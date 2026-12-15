@@ -1,0 +1,126 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_1",
+    "name": "男生",
+    "file": "ref_char_char_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create ONE photorealistic live-action character reference.\n\nCharacter:\n男生\n\nGender:\n男\n\nGender requirement:\nCreate exactly ONE adult man. He must clearly appear male. Do not create a woman.\n\nAppearance:\nUse an ordinary natural fictional appearance. Do not invent unusual distinctive features.\n\nExact clothing from the story:\n黑色衣服\n\nCOMPOSITION:\n\nShow the entire person from the top of the head to both feet.\n\nFront-facing view only.\nThe person stands upright and faces directly toward the camera.\nBoth eyes and the entire face must be visible.\nBoth feet must remain inside the image.\nLeave clear empty space above the head and below the feet.\n\nDo not use side profile.\nDo not use rear view.\nDo not crop the head or feet.\nDo not generate multiple people.\n\nPlain light gray studio background.\nSoft, even lighting.\nRealistic human anatomy.\n\nThe clothing color and type must follow the original story.\nDo not replace or omit specified clothing.\n\nNo text, logo, watermark or unrelated objects.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_1",
+    "name": "白色小狗",
+    "file": "ref_prop_prop_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic animal reference image.\n\nAnimal:\n白色小狗\n\nDescription:\n白色毛色的小狗\n\nShow exactly ONE complete animal.\nThe entire head, body and all four legs must be visible.\nUse a natural standing pose.\nShow the face and distinctive features clearly.\n\nDo not include another animal.\nDo not include unrelated people.\nPlain neutral background.\nNo text, logo or watermark.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_001",
+    "name": "公園",
+    "file": "ref_scene_001.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic cinematic EMPTY ENVIRONMENT reference.\n\nORIGINAL USER STORY:\n黑色衣服的男生與白色小狗在公園結束散步\n\nRequired location: 公園\n\nSCENE DESCRIPTION:\n- 開闊的公園環境，綠地與步道。\n- 開闊的公園環境，散步活動持續進行中。\n- 公園的散步區域，散步活動告一段落。\n\nENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 綠地\n- MUST be visible: 步道\n\nLIGHTING:\nNatural daylight\n\nShow the actual environment needed for the story.\nStatic environmental objects must be visible.\n\nCRITICAL RULES:\n\n- This image is an EMPTY ENVIRONMENT reference.\n- Do NOT show any person, human figure, or human silhouette.\n- Do NOT show any animal.\n- Do NOT show any handheld prop.\n- Only show the static environment and fixed scenery objects.\n- Do not invent unrelated scenery, buildings or landmarks.\n- No text, logo or watermark.\n\nUSER REVISION HISTORY:\n1. 跟我第一張人物參考圖的圖片以及小狗沒有一致阿\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n7. The first reference image (Image 0) is the PREVIOUS VERSION\n   of this exact asset.\n   Treat Image 0 as the base image to be edited.\n   Modify only the parts the user asked to change.\n   Preserve everything else from Image 0\n   (identity, clothing, pose, composition, environment).\n",
+    "review_context": "",
+    "revision_history": [
+      "跟我第一張人物參考圖的圖片以及小狗沒有一致阿"
+    ],
+    "edit_history": [
+      {
+        "regeneration": 1,
+        "feedback": "跟我第一張人物參考圖的圖片以及小狗沒有一致阿",
+        "edit_reference_file": "_edit_ref_ref_scene_001_v01.png"
+      }
+    ],
+    "regeneration_count": 1,
+    "shot_ids": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_1",
+    "name": "Shot 1",
+    "file": "keyframe_shot_01.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n黑色衣服的男生與白色小狗在公園結束散步\n\nSHOT:\nShot 1 of 3\n\nLOCATION:\n公園\n\nSCENE DESCRIPTION:\n開闊的公園環境，綠地與步道。\n\nENVIRONMENT ELEMENTS:\n- 綠地\n- 步道\n\nACTION THAT MUST BE SHOWN:\n黑色衣服的男生與白色小狗在公園散步\n\nVISUAL DESCRIPTION:\n穿著黑色衣服的男生與白色小狗一同走在公園的步道上。\n\nCHARACTERS:\n- 男生; gender=男; appearance=未指定; clothing=黑色衣服\n\nPROPS AND ANIMALS:\n- 白色小狗; description=白色毛色的小狗; location=公園; holder=未指定; status=散步中\n\nCAMERA:\nMedium Shot\nEye-level\nTracking\n\nLIGHTING:\nNatural daylight\n\nSTATE BEFORE:\n{\n  \"char_1\": \"散步開始前\",\n  \"prop_1\": \"散步開始前\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"散步進行中\",\n  \"prop_1\": \"散步進行中\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 男生\n- Image 1: scene: 公園\n- Image 2: prop_or_animal: 白色小狗\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.",
+    "review_context": "原始劇情：黑色衣服的男生與白色小狗在公園結束散步\n鏡頭位置：Shot 1 / 3\n本鏡頭場景：公園\n本鏡頭要呈現的動作：黑色衣服的男生與白色小狗在公園散步\n畫面描述：穿著黑色衣服的男生與白色小狗一同走在公園的步道上。\n景別：Medium Shot\n拍攝時間：4.0 秒\n環境元素：綠地、步道",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_id": 1,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_2",
+    "name": "Shot 2",
+    "file": "keyframe_shot_02.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n黑色衣服的男生與白色小狗在公園結束散步\n\nSHOT:\nShot 2 of 3\n\nLOCATION:\n公園\n\nSCENE DESCRIPTION:\n開闊的公園環境，散步活動持續進行中。\n\nENVIRONMENT ELEMENTS:\n- 綠地\n- 步道\n\nACTION THAT MUST BE SHOWN:\n黑色衣服的男生與白色小狗繼續在公園散步\n\nVISUAL DESCRIPTION:\n穿著黑色衣服的男生與白色小狗在公園中並肩前行，動作流暢。\n\nCHARACTERS:\n- 男生; gender=男; appearance=未指定; clothing=黑色衣服\n\nPROPS AND ANIMALS:\n- 白色小狗; description=白色毛色的小狗; location=公園; holder=未指定; status=散步中\n\nCAMERA:\nFull Shot\nEye-level\nPan\n\nLIGHTING:\nNatural daylight\n\nSTATE BEFORE:\n{\n  \"char_1\": \"散步進行中\",\n  \"prop_1\": \"散步進行中\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"即將結束散步\",\n  \"prop_1\": \"即將結束散步\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 男生\n- Image 1: scene: 公園\n- Image 2: prop_or_animal: 白色小狗\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.",
+    "review_context": "原始劇情：黑色衣服的男生與白色小狗在公園結束散步\n鏡頭位置：Shot 2 / 3\n本鏡頭場景：公園\n本鏡頭要呈現的動作：黑色衣服的男生與白色小狗繼續在公園散步\n畫面描述：穿著黑色衣服的男生與白色小狗在公園中並肩前行，動作流暢。\n景別：Full Shot\n拍攝時間：4.0 秒\n環境元素：綠地、步道",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_id": 2,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_3",
+    "name": "Shot 3",
+    "file": "keyframe_shot_03.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n黑色衣服的男生與白色小狗在公園結束散步\n\nSHOT:\nShot 3 of 3\n\nLOCATION:\n公園\n\nSCENE DESCRIPTION:\n公園的散步區域，散步活動告一段落。\n\nENVIRONMENT ELEMENTS:\n- 綠地\n- 步道\n\nACTION THAT MUST BE SHOWN:\n黑色衣服的男生與白色小狗在公園結束散步\n\nVISUAL DESCRIPTION:\n穿著黑色衣服的男生停下腳步，白色小狗也停在身旁，散步圓滿結束。\n\nCHARACTERS:\n- 男生; gender=男; appearance=未指定; clothing=黑色衣服\n\nPROPS AND ANIMALS:\n- 白色小狗; description=白色毛色的小狗; location=公園; holder=未指定; status=散步中\n\nCAMERA:\nMedium Shot\nEye-level\nStatic\n\nLIGHTING:\nNatural daylight\n\nSTATE BEFORE:\n{\n  \"char_1\": \"即將結束散步\",\n  \"prop_1\": \"即將結束散步\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"散步已結束\",\n  \"prop_1\": \"散步已結束\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 男生\n- Image 1: scene: 公園\n- Image 2: prop_or_animal: 白色小狗\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.",
+    "review_context": "原始劇情：黑色衣服的男生與白色小狗在公園結束散步\n鏡頭位置：Shot 3 / 3\n本鏡頭場景：公園\n本鏡頭要呈現的動作：黑色衣服的男生與白色小狗在公園結束散步\n畫面描述：穿著黑色衣服的男生停下腳步，白色小狗也停在身旁，散步圓滿結束。\n景別：Medium Shot\n拍攝時間：4.0 秒\n環境元素：綠地、步道",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_id": 3,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  }
+]

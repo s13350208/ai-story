@@ -1,0 +1,153 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "女性",
+      "gender": "女",
+      "appearance": "未指定",
+      "current_clothing": "黑色衣服"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "餐桌",
+      "description": "餐廳內的桌子，外觀未指定",
+      "original_owner": "餐廳",
+      "current_holder": "無",
+      "current_wearer": "無",
+      "current_location": "餐廳",
+      "status": "固定於場景中",
+      "is_fixed_in_scene": true
+    },
+    "prop_2": {
+      "prop_id": "prop_2",
+      "name": "椅子",
+      "description": "餐廳內的座位，外觀未指定",
+      "original_owner": "餐廳",
+      "current_holder": "無",
+      "current_wearer": "無",
+      "current_location": "餐廳",
+      "status": "固定於場景中",
+      "is_fixed_in_scene": true
+    },
+    "prop_3": {
+      "prop_id": "prop_3",
+      "name": "餐點",
+      "description": "餐廳供應的食物，外觀未指定",
+      "original_owner": "餐廳",
+      "current_holder": "女性",
+      "current_wearer": "無",
+      "current_location": "餐桌上",
+      "status": "準備食用",
+      "is_fixed_in_scene": false
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "餐廳",
+      "scene_description": "一家佈局簡單的餐廳內部，擺放著餐桌與椅子。",
+      "environment_elements": [
+        "餐桌",
+        "椅子"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿著黑色衣服的女性走進餐廳並走向座位準備入座。",
+      "visual_description": "穿著黑色衣服的女性走向餐廳內的餐桌與椅子。",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Pan",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Indoor warm lighting",
+      "state_before": {
+        "char_1": "尚未到達餐廳",
+        "prop_3": "尚未上桌"
+      },
+      "state_after": {
+        "char_1": "已在餐廳座位坐下",
+        "prop_3": "尚未上桌"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "餐廳",
+      "scene_description": "餐廳內的餐桌旁，餐點被送上桌。",
+      "environment_elements": [
+        "餐桌",
+        "椅子"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2",
+        "prop_3"
+      ],
+      "action": "穿著黑色衣服的女性坐在餐桌前，等待用餐。",
+      "visual_description": "穿著黑色衣服的女性坐在椅子上，目光注視著餐桌，餐點隨後送上。",
+      "shot_type": "Medium Close-up",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "期待"
+      },
+      "lighting": "Indoor warm lighting",
+      "state_before": {
+        "char_1": "已在餐廳座位坐下",
+        "prop_3": "尚未上桌"
+      },
+      "state_after": {
+        "char_1": "坐在餐桌前準備用餐",
+        "prop_3": "已放置於餐桌上"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "餐廳",
+      "scene_description": "餐廳內的餐桌旁，穿著黑色衣服的女性正在吃飯。",
+      "environment_elements": [
+        "餐桌",
+        "椅子"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2",
+        "prop_3"
+      ],
+      "action": "穿著黑色衣服的女性在餐廳吃飯。",
+      "visual_description": "穿著黑色衣服的女性坐在餐桌前用餐，畫面呈現溫馨的用餐氛圍。",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "愉悅"
+      },
+      "lighting": "Indoor warm lighting",
+      "state_before": {
+        "char_1": "坐在餐桌前準備用餐",
+        "prop_3": "已放置於餐桌上"
+      },
+      "state_after": {
+        "char_1": "正在餐廳用餐",
+        "prop_3": "正在食用中"
+      }
+    }
+  ]
+}

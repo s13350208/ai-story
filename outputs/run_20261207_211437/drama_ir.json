@@ -1,0 +1,143 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "男生",
+      "gender": "男",
+      "appearance": "未指定",
+      "current_clothing": "未指定"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "小狗",
+      "description": "未指定外觀的小狗",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
+      "current_wearer": "未指定",
+      "current_location": "未指定",
+      "status": "伴隨散步中",
+      "is_fixed_in_scene": false
+    },
+    "prop_2": {
+      "prop_id": "prop_2",
+      "name": "牽繩",
+      "description": "連接男生與小狗的牽繩，外觀未指定",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
+      "current_wearer": "未指定",
+      "current_location": "未指定",
+      "status": "使用中",
+      "is_fixed_in_scene": false
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "未指定",
+      "scene_description": "穿著紅色外套的男生準備帶小狗出門散步的初始場景",
+      "environment_elements": [
+        "地面"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿著紅色外套的男生準備牽著他的小狗出發散步",
+      "visual_description": "穿著紅色外套的男生站在畫面中，身旁站著他的小狗，手中拿著牽繩準備出發。",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "微笑"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "準備散步",
+        "prop_1": "準備出發",
+        "prop_2": "準備使用"
+      },
+      "state_after": {
+        "char_1": "開始散步",
+        "prop_1": "同行中",
+        "prop_2": "使用中"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "未指定",
+      "scene_description": "穿著紅色外套的男生牽著小狗在路上散步的中段過程",
+      "environment_elements": [
+        "道路"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿著紅色外套的男生牽著他的小狗一起往前散步",
+      "visual_description": "穿著紅色外套的男生手握牽繩，牽著小狗向前行走，畫面呈現散步的動態過程。",
+      "shot_type": "Full Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Tracking",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "放鬆"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "開始散步",
+        "prop_1": "同行中",
+        "prop_2": "使用中"
+      },
+      "state_after": {
+        "char_1": "持續散步",
+        "prop_1": "持續同行",
+        "prop_2": "持續使用"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "未指定",
+      "scene_description": "穿著紅色外套的男生完成散步過程的結尾畫面",
+      "environment_elements": [
+        "道路"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿著紅色外套的男生牽著他的小狗結束散步行程",
+      "visual_description": "穿著紅色外套的男生與小狗結束散步並肩而立，畫面定格。",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "愉快"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "持續散步",
+        "prop_1": "持續同行",
+        "prop_2": "持續使用"
+      },
+      "state_after": {
+        "char_1": "完成散步",
+        "prop_1": "散步完成",
+        "prop_2": "使用完成"
+      }
+    }
+  ]
+}

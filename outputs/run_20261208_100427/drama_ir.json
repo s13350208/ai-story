@@ -1,0 +1,123 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "穿黑色衣服的男生",
+      "gender": "男",
+      "appearance": "外貌未指定",
+      "current_clothing": "黑色衣服"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "白色小狗",
+      "description": "白色小狗",
+      "original_owner": "char_1",
+      "current_holder": "未指定",
+      "current_wearer": "未指定",
+      "current_location": "公園",
+      "status": "散步結束",
+      "is_fixed_in_scene": false
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "公園",
+      "scene_description": "公園戶外環境",
+      "environment_elements": [
+        "公園"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿黑色衣服的男生與白色小狗在公園進行散步的尾聲",
+      "visual_description": "穿黑色衣服的男生與白色小狗在公園中",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "散步中",
+        "prop_1": "散步中"
+      },
+      "state_after": {
+        "char_1": "散步進行中",
+        "prop_1": "散步進行中"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "公園",
+      "scene_description": "公園戶外環境",
+      "environment_elements": [
+        "公園"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿黑色衣服的男生與白色小狗在公園準備結束散步",
+      "visual_description": "中景呈現穿黑色衣服的男生與白色小狗在公園停留",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "散步進行中",
+        "prop_1": "散步進行中"
+      },
+      "state_after": {
+        "char_1": "準備結束散步",
+        "prop_1": "準備結束散步"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "公園",
+      "scene_description": "公園戶外環境",
+      "environment_elements": [
+        "公園"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿黑色衣服的男生與白色小狗在公園結束散步",
+      "visual_description": "特寫穿黑色衣服的男生與白色小狗結束散步的時刻",
+      "shot_type": "Close-up",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "微笑"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "準備結束散步",
+        "prop_1": "準備結束散步"
+      },
+      "state_after": {
+        "char_1": "結束散步",
+        "prop_1": "結束散步"
+      }
+    }
+  ]
+}

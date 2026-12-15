@@ -1,0 +1,335 @@
+========== SHOT 1 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+1
+
+Shot Sequence:
+Shot 1 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+未指定
+
+Visual Description:
+女生穿著粉色衣服，手持垃圾準備出發
+
+Lighting:
+Natural daylight
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女生
+Appearance: 未指定
+Clothing: 粉色衣服
+
+
+====================================
+PROP / ANIMAL INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 垃圾
+Description: 未指定的垃圾
+Original Owner: 未指定
+Current Holder: 女生
+Current Wearer: 未指定
+Current Location: 女生手中
+Status: 準備丟棄
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+女生拿著垃圾準備去丟
+
+Character Expressions:
+char_1: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Wide Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'clothing': '粉色衣服', 'trash_holder': '女生', 'trash_status': '準備丟棄'}
+
+State After:
+{'clothing': '粉色衣服', 'trash_holder': '女生', 'trash_status': '準備丟棄'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+9. Maintain consistent animal identity, fur color,
+   body shape, and distinctive features across shots.
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.
+
+========== SHOT 2 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+2
+
+Shot Sequence:
+Shot 2 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+未指定
+
+Visual Description:
+女生穿著粉色衣服，手持垃圾走向垃圾桶方向
+
+Lighting:
+Natural daylight
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女生
+Appearance: 未指定
+Clothing: 粉色衣服
+
+
+====================================
+PROP / ANIMAL INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 垃圾
+Description: 未指定的垃圾
+Original Owner: 未指定
+Current Holder: 女生
+Current Wearer: 未指定
+Current Location: 女生手中
+Status: 準備丟棄
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+女生拿著垃圾走向垃圾桶
+
+Character Expressions:
+char_1: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Medium Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Tracking
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'clothing': '粉色衣服', 'trash_holder': '女生', 'trash_status': '準備丟棄'}
+
+State After:
+{'clothing': '粉色衣服', 'trash_holder': '女生', 'trash_status': '準備丟棄'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+9. Maintain consistent animal identity, fur color,
+   body shape, and distinctive features across shots.
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.
+
+========== SHOT 3 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+3
+
+Shot Sequence:
+Shot 3 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+未指定
+
+Visual Description:
+女生穿著粉色衣服，將手中的垃圾丟進垃圾桶
+
+Lighting:
+Natural daylight
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女生
+Appearance: 未指定
+Clothing: 粉色衣服
+
+
+====================================
+PROP / ANIMAL INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 垃圾
+Description: 未指定的垃圾
+Original Owner: 未指定
+Current Holder: 女生
+Current Wearer: 未指定
+Current Location: 女生手中
+Status: 準備丟棄
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+女生將垃圾丟進垃圾桶
+
+Character Expressions:
+char_1: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Medium Close-up
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'clothing': '粉色衣服', 'trash_holder': '女生', 'trash_status': '準備丟棄'}
+
+State After:
+{'clothing': '粉色衣服', 'trash_holder': '無', 'trash_status': '已丟進垃圾桶'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+9. Maintain consistent animal identity, fur color,
+   body shape, and distinctive features across shots.
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.

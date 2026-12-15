@@ -1,0 +1,192 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_1",
+    "name": "短髮女生",
+    "file": "ref_char_char_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create ONE photorealistic live-action character reference.\n\nCharacter:\n短髮女生\n\nGender:\n女\n\nGender requirement:\nCreate exactly ONE adult woman. She must clearly appear female. Do not create a man.\n\nAppearance:\n短髮\n\nExact clothing from the story:\n紅衣服黑褲子\n\nCOMPOSITION:\n\nShow the entire person from the top of the head to both feet.\n\nFront-facing view only.\nThe person stands upright and faces directly toward the camera.\nBoth eyes and the entire face must be visible.\nBoth feet must remain inside the image.\nLeave clear empty space above the head and below the feet.\n\nDo not use side profile.\nDo not use rear view.\nDo not crop the head or feet.\nDo not generate multiple people.\n\nPlain light gray studio background.\nSoft, even lighting.\nRealistic human anatomy.\n\nThe clothing color and type must follow the original story.\nDo not replace or omit specified clothing.\n\nNo text, logo, watermark or unrelated objects.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_1",
+    "name": "香蕉",
+    "file": "ref_prop_prop_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic isolated prop reference image.\n\nObject:\n香蕉\n\nDescription:\n外觀未指定的香蕉\n\nShow one complete object only.\nUse a simple neutral background.\nMake the object's shape, color, material and details\nclearly visible.\n\nDo not add people, hands or unrelated objects.\nNo text, logo or watermark.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_001",
+    "name": "辦公室門外",
+    "file": "ref_scene_001.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic cinematic EMPTY ENVIRONMENT reference.\n\nORIGINAL USER STORY:\n身穿紅衣服黑褲子的短髮女生拿著香蕉走進辦公室\n\nRequired location: 辦公室門外\n\nSCENE DESCRIPTION:\n- 辦公室入口外的走廊通道，環境中性\n\nENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 辦公室大門\n- MUST be visible: 牆壁\n- MUST be visible: 辦公室大門：辦公室的進出門，固定在場景中\n\nLIGHTING:\nNatural indoor lighting\n\nShow the actual environment needed for the story.\nStatic environmental objects must be visible.\n\nCRITICAL RULES:\n\n- This image is an EMPTY ENVIRONMENT reference.\n- Do NOT show any person, human figure, or human silhouette.\n- Do NOT show any animal.\n- Do NOT show any handheld prop.\n- Only show the static environment and fixed scenery objects.\n- Do not invent unrelated scenery, buildings or landmarks.\n- No text, logo or watermark.\n\nUSER REVISION HISTORY:\n1. 我不要那個OFFICE字 可以改掉\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n7. The first reference image (Image 0) is the PREVIOUS VERSION\n   of this exact asset.\n   Treat Image 0 as the base image to be edited.\n   Modify only the parts the user asked to change.\n   Preserve everything else from Image 0\n   (identity, clothing, pose, composition, environment).\n",
+    "review_context": "",
+    "revision_history": [
+      "我不要那個OFFICE字 可以改掉"
+    ],
+    "edit_history": [
+      {
+        "regeneration": 1,
+        "feedback": "我不要那個OFFICE字 可以改掉",
+        "edit_reference_file": "_edit_ref_ref_scene_001_v01.png"
+      }
+    ],
+    "regeneration_count": 1,
+    "shot_ids": [
+      1
+    ]
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_002",
+    "name": "辦公室入口",
+    "file": "ref_scene_002.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic cinematic EMPTY ENVIRONMENT reference.\n\nORIGINAL USER STORY:\n身穿紅衣服黑褲子的短髮女生拿著香蕉走進辦公室\n\nRequired location: 辦公室入口\n\nSCENE DESCRIPTION:\n- 辦公室內部與入口交界處，空間中性\n\nENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 辦公室大門\n- MUST be visible: 辦公室地板\n- MUST be visible: 辦公室大門：辦公室的進出門，固定在場景中\n\nLIGHTING:\nBright indoor lighting\n\nShow the actual environment needed for the story.\nStatic environmental objects must be visible.\n\nCRITICAL RULES:\n\n- This image is an EMPTY ENVIRONMENT reference.\n- Do NOT show any person, human figure, or human silhouette.\n- Do NOT show any animal.\n- Do NOT show any handheld prop.\n- Only show the static environment and fixed scenery objects.\n- Do not invent unrelated scenery, buildings or landmarks.\n- No text, logo or watermark.\n\nUSER REVISION HISTORY:\n1. 環境有點太空了 加一點辦公室該有的 例如辦公桌之類的\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n7. The first reference image (Image 0) is the PREVIOUS VERSION\n   of this exact asset.\n   Treat Image 0 as the base image to be edited.\n   Modify only the parts the user asked to change.\n   Preserve everything else from Image 0\n   (identity, clothing, pose, composition, environment).\n",
+    "review_context": "",
+    "revision_history": [
+      "環境有點太空了 加一點辦公室該有的 例如辦公桌之類的"
+    ],
+    "edit_history": [
+      {
+        "regeneration": 1,
+        "feedback": "環境有點太空了 加一點辦公室該有的 例如辦公桌之類的",
+        "edit_reference_file": "_edit_ref_ref_scene_002_v01.png"
+      }
+    ],
+    "regeneration_count": 1,
+    "shot_ids": [
+      2
+    ]
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_003",
+    "name": "辦公室",
+    "file": "ref_scene_003.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic cinematic EMPTY ENVIRONMENT reference.\n\nORIGINAL USER STORY:\n身穿紅衣服黑褲子的短髮女生拿著香蕉走進辦公室\n\nRequired location: 辦公室\n\nSCENE DESCRIPTION:\n- 辦公室內部空間，環境中性\n\nENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 辦公室地板\n- MUST be visible: 辦公桌椅\n- MUST be visible: 辦公室大門：辦公室的進出門，固定在場景中\n\nLIGHTING:\nBright indoor lighting\n\nShow the actual environment needed for the story.\nStatic environmental objects must be visible.\n\nCRITICAL RULES:\n\n- This image is an EMPTY ENVIRONMENT reference.\n- Do NOT show any person, human figure, or human silhouette.\n- Do NOT show any animal.\n- Do NOT show any handheld prop.\n- Only show the static environment and fixed scenery objects.\n- Do not invent unrelated scenery, buildings or landmarks.\n- No text, logo or watermark.\n\nUSER REVISION HISTORY:\n1. 這張圖與上一張圖的辦公桌長得不一樣 且人物拿香蕉的方式也不同 然後他的臉很模糊 而且我原本的人物沒有戴眼鏡\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n7. The first reference image (Image 0) is the PREVIOUS VERSION\n   of this exact asset.\n   Treat Image 0 as the base image to be edited.\n   Modify only the parts the user asked to change.\n   Preserve everything else from Image 0\n   (identity, clothing, pose, composition, environment).\n",
+    "review_context": "",
+    "revision_history": [
+      "這張圖與上一張圖的辦公桌長得不一樣 且人物拿香蕉的方式也不同 然後他的臉很模糊 而且我原本的人物沒有戴眼鏡"
+    ],
+    "edit_history": [
+      {
+        "regeneration": 1,
+        "feedback": "這張圖與上一張圖的辦公桌長得不一樣 且人物拿香蕉的方式也不同 然後他的臉很模糊 而且我原本的人物沒有戴眼鏡",
+        "edit_reference_file": "_edit_ref_ref_scene_003_v01.png"
+      }
+    ],
+    "regeneration_count": 1,
+    "shot_ids": [
+      3
+    ]
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_1",
+    "name": "Shot 1",
+    "file": "keyframe_shot_01.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n身穿紅衣服黑褲子的短髮女生拿著香蕉走進辦公室\n\nSHOT:\nShot 1 of 3\n\nLOCATION:\n辦公室門外\n\nSCENE DESCRIPTION:\n辦公室入口外的走廊通道，環境中性\n\nENVIRONMENT ELEMENTS:\n- 辦公室大門\n- 牆壁\n\nACTION THAT MUST BE SHOWN:\n身穿紅衣服黑褲子的短髮女生手拿香蕉，站在辦公室門外準備進入\n\nVISUAL DESCRIPTION:\n身穿紅衣服黑褲子的短髮女生站在辦公室門外，手裡拿著一根香蕉\n\nCHARACTERS:\n- 短髮女生; gender=女; appearance=短髮; clothing=紅衣服黑褲子\n\nPROPS AND ANIMALS:\n- 香蕉; description=外觀未指定的香蕉; location=短髮女生手上; holder=短髮女生; status=完整\n- 辦公室大門; description=辦公室的進出門，固定在場景中; location=辦公室入口; holder=未指定; status=關閉或開啟\n\nCAMERA:\nMedium Shot\nEye-level\nStatic\n\nLIGHTING:\nNatural indoor lighting\n\nSTATE BEFORE:\n{\n  \"char_1\": \"在辦公室門外\",\n  \"prop_1\": \"在短髮女生手上\",\n  \"prop_2\": \"關閉\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"在辦公室門外準備走進去\",\n  \"prop_1\": \"在短髮女生手上\",\n  \"prop_2\": \"開啟\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 短髮女生\n- Image 1: scene: 辦公室門外\n- Image 2: prop_or_animal: 香蕉\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nSTYLE:\nHigh-end commercial photography, 8k resolution, extremely detailed.\nBright and clean natural daylight, soft and perfect skin texture.\nVibrant but natural colors, crisp focus, cinematic depth of field.\nLooks like a frame from a high-budget Korean drama.\n\nDYNAMIC RULES:\n- This is a dynamic action shot, not a posed portrait.\n- The characters and animals must be actively performing the action.\n- Do NOT have characters looking directly at the camera.\n- Capture natural mid-action movement.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.\n\nUSER REVISION HISTORY:\n1. 出現兩個們不合理\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n7. The first reference image (Image 0) is the PREVIOUS VERSION\n   of this exact asset.\n   Treat Image 0 as the base image to be edited.\n   Modify only the parts the user asked to change.\n   Preserve everything else from Image 0\n   (identity, clothing, pose, composition, environment).\n",
+    "review_context": "原始劇情：身穿紅衣服黑褲子的短髮女生拿著香蕉走進辦公室\n鏡頭位置：Shot 1 / 3\n本鏡頭場景：辦公室門外\n本鏡頭要呈現的動作：身穿紅衣服黑褲子的短髮女生手拿香蕉，站在辦公室門外準備進入\n畫面描述：身穿紅衣服黑褲子的短髮女生站在辦公室門外，手裡拿著一根香蕉\n景別：Medium Shot\n拍攝時間：3.0 秒\n環境元素：辦公室大門、牆壁",
+    "revision_history": [
+      "出現兩個們不合理"
+    ],
+    "edit_history": [
+      {
+        "regeneration": 1,
+        "feedback": "出現兩個們不合理",
+        "edit_reference_file": "_edit_ref_keyframe_shot_01_v01.png"
+      }
+    ],
+    "regeneration_count": 1,
+    "shot_id": 1,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_2",
+    "name": "Shot 2",
+    "file": "keyframe_shot_02.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n身穿紅衣服黑褲子的短髮女生拿著香蕉走進辦公室\n\nSHOT:\nShot 2 of 3\n\nLOCATION:\n辦公室入口\n\nSCENE DESCRIPTION:\n辦公室內部與入口交界處，空間中性\n\nENVIRONMENT ELEMENTS:\n- 辦公室大門\n- 辦公室地板\n\nACTION THAT MUST BE SHOWN:\n身穿紅衣服黑褲子的短髮女生手拿香蕉，邁開步伐走進辦公室\n\nVISUAL DESCRIPTION:\n身穿紅衣服黑褲子的短髮女生拿著香蕉，正跨過門檻走進辦公室\n\nCHARACTERS:\n- 短髮女生; gender=女; appearance=短髮; clothing=紅衣服黑褲子\n\nPROPS AND ANIMALS:\n- 香蕉; description=外觀未指定的香蕉; location=短髮女生手上; holder=短髮女生; status=完整\n- 辦公室大門; description=辦公室的進出門，固定在場景中; location=辦公室入口; holder=未指定; status=關閉或開啟\n\nCAMERA:\nFull Shot\nEye-level\nPan\n\nLIGHTING:\nBright indoor lighting\n\nSTATE BEFORE:\n{\n  \"char_1\": \"在辦公室門外準備走進去\",\n  \"prop_1\": \"在短髮女生手上\",\n  \"prop_2\": \"開啟\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"正在走進辦公室內部\",\n  \"prop_1\": \"在短髮女生手上\",\n  \"prop_2\": \"開啟\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 短髮女生\n- Image 1: scene: 辦公室入口\n- Image 2: prop_or_animal: 香蕉\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nSTYLE:\nHigh-end commercial photography, 8k resolution, extremely detailed.\nBright and clean natural daylight, soft and perfect skin texture.\nVibrant but natural colors, crisp focus, cinematic depth of field.\nLooks like a frame from a high-budget Korean drama.\n\nDYNAMIC RULES:\n- This is a dynamic action shot, not a posed portrait.\n- The characters and animals must be actively performing the action.\n- Do NOT have characters looking directly at the camera.\n- Capture natural mid-action movement.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.",
+    "review_context": "原始劇情：身穿紅衣服黑褲子的短髮女生拿著香蕉走進辦公室\n鏡頭位置：Shot 2 / 3\n本鏡頭場景：辦公室入口\n本鏡頭要呈現的動作：身穿紅衣服黑褲子的短髮女生手拿香蕉，邁開步伐走進辦公室\n畫面描述：身穿紅衣服黑褲子的短髮女生拿著香蕉，正跨過門檻走進辦公室\n景別：Full Shot\n拍攝時間：4.0 秒\n環境元素：辦公室大門、辦公室地板",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_id": 2,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_002.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_3",
+    "name": "Shot 3",
+    "file": "keyframe_shot_03.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n身穿紅衣服黑褲子的短髮女生拿著香蕉走進辦公室\n\nSHOT:\nShot 3 of 3\n\nLOCATION:\n辦公室\n\nSCENE DESCRIPTION:\n辦公室內部空間，環境中性\n\nENVIRONMENT ELEMENTS:\n- 辦公室地板\n- 辦公桌椅\n\nACTION THAT MUST BE SHOWN:\n身穿紅衣服黑褲子的短髮女生手拿香蕉，完成走進辦公室的動作\n\nVISUAL DESCRIPTION:\n身穿紅衣服黑褲子的短髮女生拿著香蕉，已經走進辦公室內部停下腳步\n\nCHARACTERS:\n- 短髮女生; gender=女; appearance=短髮; clothing=紅衣服黑褲子\n\nPROPS AND ANIMALS:\n- 香蕉; description=外觀未指定的香蕉; location=短髮女生手上; holder=短髮女生; status=完整\n- 辦公室大門; description=辦公室的進出門，固定在場景中; location=辦公室入口; holder=未指定; status=關閉或開啟\n\nCAMERA:\nMedium Shot\nEye-level\nStatic\n\nLIGHTING:\nBright indoor lighting\n\nSTATE BEFORE:\n{\n  \"char_1\": \"正在走進辦公室內部\",\n  \"prop_1\": \"在短髮女生手上\",\n  \"prop_2\": \"開啟\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"已進入辦公室內部\",\n  \"prop_1\": \"在短髮女生手上\",\n  \"prop_2\": \"開啟\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 短髮女生\n- Image 1: scene: 辦公室\n- Image 2: prop_or_animal: 香蕉\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nSTYLE:\nHigh-end commercial photography, 8k resolution, extremely detailed.\nBright and clean natural daylight, soft and perfect skin texture.\nVibrant but natural colors, crisp focus, cinematic depth of field.\nLooks like a frame from a high-budget Korean drama.\n\nDYNAMIC RULES:\n- This is a dynamic action shot, not a posed portrait.\n- The characters and animals must be actively performing the action.\n- Do NOT have characters looking directly at the camera.\n- Capture natural mid-action movement.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.\n\nUSER REVISION HISTORY:\n1. 辦公桌跟上一張長得不一樣\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n7. The first reference image (Image 0) is the PREVIOUS VERSION\n   of this exact asset.\n   Treat Image 0 as the base image to be edited.\n   Modify only the parts the user asked to change.\n   Preserve everything else from Image 0\n   (identity, clothing, pose, composition, environment).\n",
+    "review_context": "原始劇情：身穿紅衣服黑褲子的短髮女生拿著香蕉走進辦公室\n鏡頭位置：Shot 3 / 3\n本鏡頭場景：辦公室\n本鏡頭要呈現的動作：身穿紅衣服黑褲子的短髮女生手拿香蕉，完成走進辦公室的動作\n畫面描述：身穿紅衣服黑褲子的短髮女生拿著香蕉，已經走進辦公室內部停下腳步\n景別：Medium Shot\n拍攝時間：3.0 秒\n環境元素：辦公室地板、辦公桌椅",
+    "revision_history": [
+      "辦公桌跟上一張長得不一樣"
+    ],
+    "edit_history": [
+      {
+        "regeneration": 1,
+        "feedback": "辦公桌跟上一張長得不一樣",
+        "edit_reference_file": "_edit_ref_keyframe_shot_03_v01.png"
+      }
+    ],
+    "regeneration_count": 1,
+    "shot_id": 3,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_003.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  }
+]

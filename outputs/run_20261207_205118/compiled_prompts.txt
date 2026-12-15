@@ -1,0 +1,191 @@
+========== SHOT 1 ==========
+Create one coherent cinematic live-action short drama video shot.
+
+SHOT INFORMATION
+Shot ID: 1
+Shot Sequence: Shot 1 of 3
+Duration: 3.0 seconds
+
+SCENE INFORMATION
+Location: 未指定
+Scene Description: 通往教室的室內空間，環境中性簡潔。
+Environment Elements That Must Be Visible:
+- 走廊
+- 牆壁
+Visual Description: 穿著粉色裙子的女生手裡拿著書，準備出發去上課。
+Lighting: Natural daylight
+
+CHARACTER INFORMATION
+Character ID: char_girl
+Name: 女生
+Gender: 女
+Appearance: 未指定
+Clothing: 粉色裙子
+
+PROP / ANIMAL INFORMATION
+Prop ID: prop_book
+Name: 書
+Description: 用來上課的書本
+Current Holder: char_girl
+Current Location: char_girl手上
+Status: 完整
+Fixed In Scene: False
+
+ACTION DESCRIPTION
+Main Action: 穿著粉色裙子的女生帶著書準備去上課
+Character Expressions:
+char_girl: 平靜
+
+CAMERA INFORMATION
+Shot Type: Medium Shot
+Camera Angle: Eye-level
+Camera Movement: Static
+
+CONTINUITY INFORMATION
+State Before: {'char_girl': '準備出發', 'prop_book': '在女生手上'}
+State After: {'char_girl': '移動中', 'prop_book': '在女生手上'}
+
+Continuity Requirements:
+1. Maintain the same character identity and exact clothing.
+2. Preserve the specified colors and object designs.
+3. Show the required environment and story objects.
+4. Preserve the action and its physical sequence.
+5. Do not add unrelated people, props, animals or events.
+6. Do not treat a location such as a classroom as a handheld prop.
+7. Keep the shot consistent with the storyboard keyframe.
+
+VIDEO TOOL
+Tool Name: Veo_Mock
+Control Mode: reference_image
+Storyboard keyframe to use if reference images are supported:
+keyframe_shot_01.png
+
+Generate one coherent cinematic shot.
+
+========== SHOT 2 ==========
+Create one coherent cinematic live-action short drama video shot.
+
+SHOT INFORMATION
+Shot ID: 2
+Shot Sequence: Shot 2 of 3
+Duration: 4.0 seconds
+
+SCENE INFORMATION
+Location: 教室
+Scene Description: 明亮的教室內部，有桌椅等基本設施。
+Environment Elements That Must Be Visible:
+- 教室門
+- 課桌椅
+Visual Description: 穿著粉色裙子的女生拿著書走進教室內部。
+Lighting: Indoor bright
+
+CHARACTER INFORMATION
+Character ID: char_girl
+Name: 女生
+Gender: 女
+Appearance: 未指定
+Clothing: 粉色裙子
+
+PROP / ANIMAL INFORMATION
+Prop ID: prop_book
+Name: 書
+Description: 用來上課的書本
+Current Holder: char_girl
+Current Location: char_girl手上
+Status: 完整
+Fixed In Scene: False
+
+ACTION DESCRIPTION
+Main Action: 穿著粉色裙子的女生帶著書走進教室
+Character Expressions:
+char_girl: 專注
+
+CAMERA INFORMATION
+Shot Type: Wide Shot
+Camera Angle: Eye-level
+Camera Movement: Pan
+
+CONTINUITY INFORMATION
+State Before: {'char_girl': '移動中', 'prop_book': '在女生手上'}
+State After: {'char_girl': '抵達教室座位', 'prop_book': '在女生手上'}
+
+Continuity Requirements:
+1. Maintain the same character identity and exact clothing.
+2. Preserve the specified colors and object designs.
+3. Show the required environment and story objects.
+4. Preserve the action and its physical sequence.
+5. Do not add unrelated people, props, animals or events.
+6. Do not treat a location such as a classroom as a handheld prop.
+7. Keep the shot consistent with the storyboard keyframe.
+
+VIDEO TOOL
+Tool Name: Veo_Mock
+Control Mode: reference_image
+Storyboard keyframe to use if reference images are supported:
+keyframe_shot_02.png
+
+Generate one coherent cinematic shot.
+
+========== SHOT 3 ==========
+Create one coherent cinematic live-action short drama video shot.
+
+SHOT INFORMATION
+Shot ID: 3
+Shot Sequence: Shot 3 of 3
+Duration: 4.0 seconds
+
+SCENE INFORMATION
+Location: 教室
+Scene Description: 教室內部座位區，準備開始上課。
+Environment Elements That Must Be Visible:
+- 課桌椅
+- 黑板
+Visual Description: 穿著粉色裙子的女生坐在教室內上課。
+Lighting: Indoor bright
+
+CHARACTER INFORMATION
+Character ID: char_girl
+Name: 女生
+Gender: 女
+Appearance: 未指定
+Clothing: 粉色裙子
+
+PROP / ANIMAL INFORMATION
+Prop ID: prop_book
+Name: 書
+Description: 用來上課的書本
+Current Holder: char_girl
+Current Location: char_girl手上
+Status: 完整
+Fixed In Scene: False
+
+ACTION DESCRIPTION
+Main Action: 穿著粉色裙子的女生帶著書在教室上課
+Character Expressions:
+char_girl: 認真
+
+CAMERA INFORMATION
+Shot Type: Close-up
+Camera Angle: Eye-level
+Camera Movement: Static
+
+CONTINUITY INFORMATION
+State Before: {'char_girl': '抵達教室座位', 'prop_book': '在女生手上'}
+State After: {'char_girl': '開始上課', 'prop_book': '使用中'}
+
+Continuity Requirements:
+1. Maintain the same character identity and exact clothing.
+2. Preserve the specified colors and object designs.
+3. Show the required environment and story objects.
+4. Preserve the action and its physical sequence.
+5. Do not add unrelated people, props, animals or events.
+6. Do not treat a location such as a classroom as a handheld prop.
+7. Keep the shot consistent with the storyboard keyframe.
+
+VIDEO TOOL
+Tool Name: Veo_Mock
+Control Mode: reference_image
+Storyboard keyframe to use if reference images are supported:
+keyframe_shot_03.png
+
+Generate one coherent cinematic shot.

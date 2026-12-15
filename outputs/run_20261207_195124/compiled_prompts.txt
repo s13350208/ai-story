@@ -1,0 +1,437 @@
+========== SHOT 1 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+1
+
+Shot Sequence:
+Shot 1 of 3
+
+Duration:
+4.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+餐廳
+
+Scene Description:
+一家佈局簡單的餐廳內部，擺放著餐桌與椅子。
+
+Environment Elements That Must Be Visible:
+- 餐桌
+- 椅子
+
+Visual Description:
+穿著黑色衣服的女性走向餐廳內的餐桌與椅子。
+
+Lighting:
+Indoor warm lighting
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女性
+Gender: 女
+Appearance: 未指定
+Clothing: 黑色衣服
+
+
+====================================
+PROP / ANIMAL INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 餐桌
+Description: 餐廳內的桌子，外觀未指定
+Original Owner: 餐廳
+Current Holder: 無
+Current Wearer: 無
+Current Location: 餐廳
+Status: 固定於場景中
+Fixed In Scene: True
+
+
+Prop ID: prop_2
+Name: 椅子
+Description: 餐廳內的座位，外觀未指定
+Original Owner: 餐廳
+Current Holder: 無
+Current Wearer: 無
+Current Location: 餐廳
+Status: 固定於場景中
+Fixed In Scene: True
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+穿著黑色衣服的女性走進餐廳並走向座位準備入座。
+
+Character Expressions:
+char_1: 平靜
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Medium Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Pan
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'char_1': '尚未到達餐廳', 'prop_3': '尚未上桌'}
+
+State After:
+{'char_1': '已在餐廳座位坐下', 'prop_3': '尚未上桌'}
+
+Continuity Requirements:
+1. Maintain consistent character identity and facial appearance.
+2. Maintain consistent clothing colors, patterns and styles.
+3. Maintain consistent prop identity, shape, color and ownership.
+4. Every explicitly named action target or receiving object must appear.
+5. Do not replace a trash bin with a bucket, pot, barrel or generic container.
+6. Preserve the specified action and scene information.
+7. Do not introduce unrelated characters, objects or events.
+8. Do not invent a distinctive location when the location is unspecified.
+9. Make the action visually clear and physically coherent.
+10. Maintain consistent animal identity, fur color, body shape and features.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Required Reference Assets:
+- ref_char_char_1.png
+- ref_prop_prop_1.png
+- ref_prop_prop_2.png
+- ref_scene_001.png
+
+Generate one coherent cinematic shot.
+
+========== SHOT 2 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+2
+
+Shot Sequence:
+Shot 2 of 3
+
+Duration:
+4.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+餐廳
+
+Scene Description:
+餐廳內的餐桌旁，餐點被送上桌。
+
+Environment Elements That Must Be Visible:
+- 餐桌
+- 椅子
+
+Visual Description:
+穿著黑色衣服的女性坐在椅子上，目光注視著餐桌，餐點隨後送上。
+
+Lighting:
+Indoor warm lighting
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女性
+Gender: 女
+Appearance: 未指定
+Clothing: 黑色衣服
+
+
+====================================
+PROP / ANIMAL INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 餐桌
+Description: 餐廳內的桌子，外觀未指定
+Original Owner: 餐廳
+Current Holder: 無
+Current Wearer: 無
+Current Location: 餐廳
+Status: 固定於場景中
+Fixed In Scene: True
+
+
+Prop ID: prop_2
+Name: 椅子
+Description: 餐廳內的座位，外觀未指定
+Original Owner: 餐廳
+Current Holder: 無
+Current Wearer: 無
+Current Location: 餐廳
+Status: 固定於場景中
+Fixed In Scene: True
+
+
+Prop ID: prop_3
+Name: 餐點
+Description: 餐廳供應的食物，外觀未指定
+Original Owner: 餐廳
+Current Holder: 女性
+Current Wearer: 無
+Current Location: 餐桌上
+Status: 準備食用
+Fixed In Scene: False
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+穿著黑色衣服的女性坐在餐桌前，等待用餐。
+
+Character Expressions:
+char_1: 期待
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Medium Close-up
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'char_1': '已在餐廳座位坐下', 'prop_3': '尚未上桌'}
+
+State After:
+{'char_1': '坐在餐桌前準備用餐', 'prop_3': '已放置於餐桌上'}
+
+Continuity Requirements:
+1. Maintain consistent character identity and facial appearance.
+2. Maintain consistent clothing colors, patterns and styles.
+3. Maintain consistent prop identity, shape, color and ownership.
+4. Every explicitly named action target or receiving object must appear.
+5. Do not replace a trash bin with a bucket, pot, barrel or generic container.
+6. Preserve the specified action and scene information.
+7. Do not introduce unrelated characters, objects or events.
+8. Do not invent a distinctive location when the location is unspecified.
+9. Make the action visually clear and physically coherent.
+10. Maintain consistent animal identity, fur color, body shape and features.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Required Reference Assets:
+- ref_char_char_1.png
+- ref_prop_prop_1.png
+- ref_prop_prop_2.png
+- ref_scene_001.png
+- ref_prop_prop_3.png
+
+Generate one coherent cinematic shot.
+
+========== SHOT 3 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+3
+
+Shot Sequence:
+Shot 3 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+餐廳
+
+Scene Description:
+餐廳內的餐桌旁，穿著黑色衣服的女性正在吃飯。
+
+Environment Elements That Must Be Visible:
+- 餐桌
+- 椅子
+
+Visual Description:
+穿著黑色衣服的女性坐在餐桌前用餐，畫面呈現溫馨的用餐氛圍。
+
+Lighting:
+Indoor warm lighting
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女性
+Gender: 女
+Appearance: 未指定
+Clothing: 黑色衣服
+
+
+====================================
+PROP / ANIMAL INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 餐桌
+Description: 餐廳內的桌子，外觀未指定
+Original Owner: 餐廳
+Current Holder: 無
+Current Wearer: 無
+Current Location: 餐廳
+Status: 固定於場景中
+Fixed In Scene: True
+
+
+Prop ID: prop_2
+Name: 椅子
+Description: 餐廳內的座位，外觀未指定
+Original Owner: 餐廳
+Current Holder: 無
+Current Wearer: 無
+Current Location: 餐廳
+Status: 固定於場景中
+Fixed In Scene: True
+
+
+Prop ID: prop_3
+Name: 餐點
+Description: 餐廳供應的食物，外觀未指定
+Original Owner: 餐廳
+Current Holder: 女性
+Current Wearer: 無
+Current Location: 餐桌上
+Status: 準備食用
+Fixed In Scene: False
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+穿著黑色衣服的女性在餐廳吃飯。
+
+Character Expressions:
+char_1: 愉悅
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Medium Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'char_1': '坐在餐桌前準備用餐', 'prop_3': '已放置於餐桌上'}
+
+State After:
+{'char_1': '正在餐廳用餐', 'prop_3': '正在食用中'}
+
+Continuity Requirements:
+1. Maintain consistent character identity and facial appearance.
+2. Maintain consistent clothing colors, patterns and styles.
+3. Maintain consistent prop identity, shape, color and ownership.
+4. Every explicitly named action target or receiving object must appear.
+5. Do not replace a trash bin with a bucket, pot, barrel or generic container.
+6. Preserve the specified action and scene information.
+7. Do not introduce unrelated characters, objects or events.
+8. Do not invent a distinctive location when the location is unspecified.
+9. Make the action visually clear and physically coherent.
+10. Maintain consistent animal identity, fur color, body shape and features.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Required Reference Assets:
+- ref_char_char_1.png
+- ref_prop_prop_1.png
+- ref_prop_prop_2.png
+- ref_scene_001.png
+- ref_prop_prop_3.png
+
+Generate one coherent cinematic shot.

@@ -1,0 +1,353 @@
+========== SHOT 1 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+1
+
+Shot Sequence:
+Shot 1 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+未指定
+
+Visual Description:
+Medium shot of the girl holding a microphone, with the boy standing next to her, ready to sing.
+
+Lighting:
+未指定
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女生
+Appearance: 未指定
+Clothing: 未指定
+
+
+Character ID: char_2
+Name: 男生
+Appearance: 未指定
+Clothing: 未指定
+
+
+====================================
+PROP INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 麥克風
+Description: 唱歌用的麥克風
+Original Owner: 未指定
+Current Holder: 女生
+Current Wearer: 未指定
+Current Location: 未指定
+Status: 使用中
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+女生拿著麥克風準備唱歌，男生在旁陪伴
+
+Character Expressions:
+char_1: 未指定
+char_2: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Medium Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'microphone_holder': '未指定', 'singing_status': '未開始'}
+
+State After:
+{'microphone_holder': '女生', 'singing_status': '開始唱歌'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.
+
+========== SHOT 2 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+2
+
+Shot Sequence:
+Shot 2 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+未指定
+
+Visual Description:
+Wide shot showing both the girl and the boy singing together in the room.
+
+Lighting:
+未指定
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女生
+Appearance: 未指定
+Clothing: 未指定
+
+
+Character ID: char_2
+Name: 男生
+Appearance: 未指定
+Clothing: 未指定
+
+
+====================================
+PROP INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 麥克風
+Description: 唱歌用的麥克風
+Original Owner: 未指定
+Current Holder: 女生
+Current Wearer: 未指定
+Current Location: 未指定
+Status: 使用中
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+女生和男生一起合唱
+
+Character Expressions:
+char_1: 未指定
+char_2: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Wide Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'microphone_holder': '女生', 'singing_status': '開始唱歌'}
+
+State After:
+{'microphone_holder': '女生', 'singing_status': '合唱中'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.
+
+========== SHOT 3 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+3
+
+Shot Sequence:
+Shot 3 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+未指定
+
+Visual Description:
+Close-up of the girl and the boy finishing the song and smiling.
+
+Lighting:
+未指定
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女生
+Appearance: 未指定
+Clothing: 未指定
+
+
+Character ID: char_2
+Name: 男生
+Appearance: 未指定
+Clothing: 未指定
+
+
+====================================
+PROP INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 麥克風
+Description: 唱歌用的麥克風
+Original Owner: 未指定
+Current Holder: 女生
+Current Wearer: 未指定
+Current Location: 未指定
+Status: 使用中
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+一曲結束，兩人完成唱歌
+
+Character Expressions:
+char_1: 未指定
+char_2: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Close-up
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'microphone_holder': '女生', 'singing_status': '合唱中'}
+
+State After:
+{'microphone_holder': '女生', 'singing_status': '唱歌結束'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.

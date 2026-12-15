@@ -1,0 +1,67 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_1",
+    "name": "女生",
+    "file": "ref_char_char_1.png",
+    "status": "generated",
+    "review_status": "rejected",
+    "review_note": "使用者不接受此圖片",
+    "prompt": "Create a photorealistic live-action character reference image.\n\nCharacter name: 女生\nCharacter ID: char_1\nGender information: female\nGender instruction: Depict one female person.\n\nAppearance requirements:\nThe story does not specify facial features, hairstyle, or body details. Create an ordinary, natural fictional appearance without adding unusual or highly distinctive traits.\n\nExact clothing description from the story:\n粉色衣服\n\nMANDATORY CLOTHING COLOR: pink. This color must be clearly visible and dominant on the specified clothing. Do not substitute another color.\n\nShow exactly one person, full body from head to toe.\nUse a neutral standing pose so the clothing is easy to inspect.\nFace, hairstyle, clothing shape and clothing colors must be clearly visible.\nUse a plain light gray studio background.\nSoft, even photography lighting.\nRealistic human proportions and fabric texture.\n\nDo not add extra people, unrelated objects, text, logos or watermark.\nDo not change or omit any clothing detail explicitly specified by the story.\n\nThis image will be the canonical character reference for every shot."
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_1",
+    "name": "垃圾",
+    "file": "ref_prop_prop_1.png",
+    "status": "generated",
+    "review_status": "rejected",
+    "review_note": "使用者不接受此圖片",
+    "prompt": "Create a photorealistic isolated object reference image.\n\nObject name: 垃圾\nDescription from the story: 未指定的垃圾\nOriginal owner: 未指定\nCurrent holder: 女生\nCurrent wearer: 未指定\nCurrent location: 女生手中\nCurrent status: 準備丟棄\n\nShow one complete object only.\nMake its shape, material, color and distinctive details easy to inspect.\nPlain light gray studio background and professional product lighting.\n\nDo not add people, hands, text, watermark or unrelated objects.\nThis is the canonical object reference for every shot.\n\nUSER REVISION REQUEST:\n你沒有照我要的場景生成阿 那個一個桶是甚麼東西\nPreserve all other story requirements."
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_001",
+    "name": "未指定",
+    "file": "ref_scene_001.png",
+    "status": "generated",
+    "review_status": "rejected",
+    "review_note": "使用者不接受此圖片",
+    "prompt": "Create a photorealistic cinematic environment reference image.\n\nThe exact location is not specified. Create only a neutral, non-distinct environment based on the environmental details below. Do not invent a famous or highly specific location.\n\nEnvironmental clues from the actual storyboard:\n- 女生穿著粉色衣服，手持垃圾準備出發\n- 女生穿著粉色衣服，手持垃圾走向垃圾桶方向\n- 女生穿著粉色衣服，將手中的垃圾丟進垃圾桶\n\nLighting information:\nNatural daylight\n\nShow the environment only.\nDo not show the main characters, animals, or story props.\nDo not add events that are not in the story.\nCreate a coherent location that can be reused across multiple shots.\nNo text, no logos, no watermark.",
+    "shot_ids": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_1",
+    "name": "Shot 1",
+    "file": "keyframe_shot_01.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考素材未通過審核或生成失敗：場景參考圖：未指定、人物參考圖：女生、道具／動物參考圖：垃圾",
+    "shot_id": 1
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_2",
+    "name": "Shot 2",
+    "file": "keyframe_shot_02.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考素材未通過審核或生成失敗：場景參考圖：未指定、人物參考圖：女生、道具／動物參考圖：垃圾",
+    "shot_id": 2
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_3",
+    "name": "Shot 3",
+    "file": "keyframe_shot_03.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考素材未通過審核或生成失敗：場景參考圖：未指定、人物參考圖：女生、道具／動物參考圖：垃圾",
+    "shot_id": 3
+  }
+]

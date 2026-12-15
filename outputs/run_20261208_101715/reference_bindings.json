@@ -1,0 +1,32 @@
+{
+  "shot_01": {
+    "shot_id": 1,
+    "characters": {
+      "char_1": "ref_char_char_1.png"
+    },
+    "props": {
+      "prop_1": "ref_prop_prop_1.png"
+    },
+    "scene": "ref_scene_001.png"
+  },
+  "shot_02": {
+    "shot_id": 2,
+    "characters": {
+      "char_1": "ref_char_char_1.png"
+    },
+    "props": {
+      "prop_1": "ref_prop_prop_1.png"
+    },
+    "scene": "ref_scene_001.png"
+  },
+  "shot_03": {
+    "shot_id": 3,
+    "characters": {
+      "char_1": "ref_char_char_1.png"
+    },
+    "props": {
+      "prop_1": "ref_prop_prop_1.png"
+    },
+    "scene": "ref_scene_001.png"
+  }
+}

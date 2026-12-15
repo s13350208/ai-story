@@ -1,0 +1,93 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "女性",
+      "gender": "female",
+      "appearance": "未指定",
+      "current_clothing": "灰色衣服"
+    }
+  },
+  "props": {},
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "未指定",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [],
+      "action": "女性穿著灰色衣服準備去上課",
+      "visual_description": "A female character wearing grey clothes is preparing to go to class.",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "clothing": "灰色衣服",
+        "location": "出發地"
+      },
+      "state_after": {
+        "clothing": "灰色衣服",
+        "location": "出發地"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "未指定",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [],
+      "action": "女性穿著灰色衣服走在去上課的路上",
+      "visual_description": "The female character in grey clothes is walking on her way to class.",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Tracking",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "clothing": "灰色衣服",
+        "location": "出發地"
+      },
+      "state_after": {
+        "clothing": "灰色衣服",
+        "location": "路上"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "未指定",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [],
+      "action": "女性穿著灰色衣服抵達並去上課",
+      "visual_description": "The female character in grey clothes arrives and attends class.",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "Indoor lighting",
+      "state_before": {
+        "clothing": "灰色衣服",
+        "location": "路上"
+      },
+      "state_after": {
+        "clothing": "灰色衣服",
+        "location": "教室"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "shot_id": 1,
+    "prompt_text": "Create one coherent cinematic live-action short drama video shot.\n\nSHOT INFORMATION\nShot ID: 1\nShot Sequence: Shot 1 of 3\nDuration: 3.0 seconds\n\nSCENE INFORMATION\nLocation: 辦公室門外\nScene Description: 辦公室入口外的走廊通道，環境中性\nEnvironment Elements That Must Be Visible:\n- 辦公室大門\n- 牆壁\nVisual Description: 身穿紅衣服黑褲子的短髮女生站在辦公室門外，手裡拿著一根香蕉\nLighting: Natural indoor lighting\n\nCHARACTER INFORMATION\nCharacter ID: char_1\nName: 短髮女生\nGender: 女\nAppearance: 短髮\nClothing: 紅衣服黑褲子\n\nPROP / ANIMAL INFORMATION\nProp ID: prop_1\nName: 香蕉\nDescription: 外觀未指定的香蕉\nCurrent Holder: 短髮女生\nCurrent Location: 短髮女生手上\nStatus: 完整\nFixed In Scene: False\n\nProp ID: prop_2\nName: 辦公室大門\nDescription: 辦公室的進出門，固定在場景中\nCurrent Holder: 未指定\nCurrent Location: 辦公室入口\nStatus: 關閉或開啟\nFixed In Scene: True\n\nACTION DESCRIPTION\nMain Action: 身穿紅衣服黑褲子的短髮女生手拿香蕉，站在辦公室門外準備進入\nCharacter Expressions:\nchar_1: 平靜\n\nCAMERA INFORMATION\nShot Type: Medium Shot\nCamera Angle: Eye-level\nCamera Movement: Static\n\nCONTINUITY INFORMATION\nState Before: {'char_1': '在辦公室門外', 'prop_1': '在短髮女生手上', 'prop_2': '關閉'}\nState After: {'char_1': '在辦公室門外準備走進去', 'prop_1': '在短髮女生手上', 'prop_2': '開啟'}\n\nContinuity Requirements:\n1. Maintain the same character identity and exact clothing.\n2. Preserve the specified colors and object designs.\n3. Show the required environment and story objects.\n4. Preserve the action and its physical sequence.\n5. Do not add unrelated people, props, animals or events.\n6. Do not treat a location such as a classroom as a handheld prop.\n7. Keep the shot consistent with the storyboard keyframe.\n\nVIDEO TOOL\nTool Name: Veo_Mock\nControl Mode: reference_image\nStoryboard keyframe to use if reference images are supported:\nkeyframe_shot_01.png\n\nGenerate one coherent cinematic shot.",
+    "control_mode": "reference_image",
+    "required_assets": [
+      "keyframe_shot_01.png"
+    ],
+    "unsatisfiable_constraints": []
+  },
+  {
+    "shot_id": 2,
+    "prompt_text": "Create one coherent cinematic live-action short drama video shot.\n\nSHOT INFORMATION\nShot ID: 2\nShot Sequence: Shot 2 of 3\nDuration: 4.0 seconds\n\nSCENE INFORMATION\nLocation: 辦公室入口\nScene Description: 辦公室內部與入口交界處，空間中性\nEnvironment Elements That Must Be Visible:\n- 辦公室大門\n- 辦公室地板\nVisual Description: 身穿紅衣服黑褲子的短髮女生拿著香蕉，正跨過門檻走進辦公室\nLighting: Bright indoor lighting\n\nCHARACTER INFORMATION\nCharacter ID: char_1\nName: 短髮女生\nGender: 女\nAppearance: 短髮\nClothing: 紅衣服黑褲子\n\nPROP / ANIMAL INFORMATION\nProp ID: prop_1\nName: 香蕉\nDescription: 外觀未指定的香蕉\nCurrent Holder: 短髮女生\nCurrent Location: 短髮女生手上\nStatus: 完整\nFixed In Scene: False\n\nProp ID: prop_2\nName: 辦公室大門\nDescription: 辦公室的進出門，固定在場景中\nCurrent Holder: 未指定\nCurrent Location: 辦公室入口\nStatus: 關閉或開啟\nFixed In Scene: True\n\nACTION DESCRIPTION\nMain Action: 身穿紅衣服黑褲子的短髮女生手拿香蕉，邁開步伐走進辦公室\nCharacter Expressions:\nchar_1: 平靜\n\nCAMERA INFORMATION\nShot Type: Full Shot\nCamera Angle: Eye-level\nCamera Movement: Pan\n\nCONTINUITY INFORMATION\nState Before: {'char_1': '在辦公室門外準備走進去', 'prop_1': '在短髮女生手上', 'prop_2': '開啟'}\nState After: {'char_1': '正在走進辦公室內部', 'prop_1': '在短髮女生手上', 'prop_2': '開啟'}\n\nContinuity Requirements:\n1. Maintain the same character identity and exact clothing.\n2. Preserve the specified colors and object designs.\n3. Show the required environment and story objects.\n4. Preserve the action and its physical sequence.\n5. Do not add unrelated people, props, animals or events.\n6. Do not treat a location such as a classroom as a handheld prop.\n7. Keep the shot consistent with the storyboard keyframe.\n\nVIDEO TOOL\nTool Name: Veo_Mock\nControl Mode: reference_image\nStoryboard keyframe to use if reference images are supported:\nkeyframe_shot_02.png\n\nGenerate one coherent cinematic shot.",
+    "control_mode": "reference_image",
+    "required_assets": [
+      "keyframe_shot_02.png"
+    ],
+    "unsatisfiable_constraints": []
+  },
+  {
+    "shot_id": 3,
+    "prompt_text": "Create one coherent cinematic live-action short drama video shot.\n\nSHOT INFORMATION\nShot ID: 3\nShot Sequence: Shot 3 of 3\nDuration: 3.0 seconds\n\nSCENE INFORMATION\nLocation: 辦公室\nScene Description: 辦公室內部空間，環境中性\nEnvironment Elements That Must Be Visible:\n- 辦公室地板\n- 辦公桌椅\nVisual Description: 身穿紅衣服黑褲子的短髮女生拿著香蕉，已經走進辦公室內部停下腳步\nLighting: Bright indoor lighting\n\nCHARACTER INFORMATION\nCharacter ID: char_1\nName: 短髮女生\nGender: 女\nAppearance: 短髮\nClothing: 紅衣服黑褲子\n\nPROP / ANIMAL INFORMATION\nProp ID: prop_1\nName: 香蕉\nDescription: 外觀未指定的香蕉\nCurrent Holder: 短髮女生\nCurrent Location: 短髮女生手上\nStatus: 完整\nFixed In Scene: False\n\nProp ID: prop_2\nName: 辦公室大門\nDescription: 辦公室的進出門，固定在場景中\nCurrent Holder: 未指定\nCurrent Location: 辦公室入口\nStatus: 關閉或開啟\nFixed In Scene: True\n\nACTION DESCRIPTION\nMain Action: 身穿紅衣服黑褲子的短髮女生手拿香蕉，完成走進辦公室的動作\nCharacter Expressions:\nchar_1: 平靜\n\nCAMERA INFORMATION\nShot Type: Medium Shot\nCamera Angle: Eye-level\nCamera Movement: Static\n\nCONTINUITY INFORMATION\nState Before: {'char_1': '正在走進辦公室內部', 'prop_1': '在短髮女生手上', 'prop_2': '開啟'}\nState After: {'char_1': '已進入辦公室內部', 'prop_1': '在短髮女生手上', 'prop_2': '開啟'}\n\nContinuity Requirements:\n1. Maintain the same character identity and exact clothing.\n2. Preserve the specified colors and object designs.\n3. Show the required environment and story objects.\n4. Preserve the action and its physical sequence.\n5. Do not add unrelated people, props, animals or events.\n6. Do not treat a location such as a classroom as a handheld prop.\n7. Keep the shot consistent with the storyboard keyframe.\n\nVIDEO TOOL\nTool Name: Veo_Mock\nControl Mode: reference_image\nStoryboard keyframe to use if reference images are supported:\nkeyframe_shot_03.png\n\nGenerate one coherent cinematic shot.",
+    "control_mode": "reference_image",
+    "required_assets": [
+      "keyframe_shot_03.png"
+    ],
+    "unsatisfiable_constraints": []
+  }
+]

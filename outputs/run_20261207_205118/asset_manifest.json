@@ -1,0 +1,100 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_girl",
+    "name": "女生",
+    "file": "ref_char_char_girl.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create ONE photorealistic live-action character reference.\n\nCharacter:\n女生\n\nGender:\n女\n\nGender requirement:\nCreate exactly ONE adult woman. She must clearly appear female. Do not create a man.\n\nAppearance:\nUse an ordinary natural fictional appearance. Do not invent unusual distinctive features.\n\nExact clothing from the story:\n粉色裙子\n\nCOMPOSITION:\n\nShow the entire person from the top of the head to both feet.\n\nFront-facing view only.\nThe person stands upright and faces directly toward the camera.\nBoth eyes and the entire face must be visible.\nBoth feet must remain inside the image.\nLeave clear empty space above the head and below the feet.\n\nDo not use side profile.\nDo not use rear view.\nDo not crop the head or feet.\nDo not generate multiple people.\n\nPlain light gray studio background.\nSoft, even lighting.\nRealistic human anatomy.\n\nThe clothing color and type must follow the original story.\nDo not replace or omit specified clothing.\n\nNo text, logo, watermark or unrelated objects.\n\nUSER REVISION REQUEST:\n女生穿的粉色洋裝\nPreserve all other story requirements."
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_book",
+    "name": "書",
+    "file": "ref_prop_prop_book.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create one photorealistic isolated prop reference image.\n\nObject:\n書\n\nDescription:\n用來上課的書本\n\nShow one complete object only.\nUse a simple neutral background.\nMake the object's shape, color, material and details\nclearly visible.\n\nDo not add people, hands or unrelated objects.\nNo text, logo or watermark.\n\nUSER REVISION REQUEST:\n就要國文課本這四個字就好 要看的出來是這四個字\nPreserve all other story requirements."
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_001",
+    "name": "未指定",
+    "file": "ref_scene_001.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create one photorealistic cinematic environment reference.\n\nORIGINAL USER STORY:\n穿著粉色裙子的女生帶著書去教室上課\n\n\nThe precise location is unspecified.\nUse a neutral environment that only supports the story action.\nDo not invent a famous place, historic street, temple,\nmountain village or unrelated architecture.\n\n\nSCENE DESCRIPTION:\n- 通往教室的室內空間，環境中性簡潔。\n\nENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 走廊\n- MUST be visible: 牆壁\n\nVISUAL CLUES:\n- 穿著粉色裙子的女生手裡拿著書，準備出發去上課。\n\nLIGHTING:\nNatural daylight\n\nShow the actual environment needed for the story.\nStatic environmental objects must be visible.\n\nDo not show the main character.\nDo not show movable hand-held props.\nDo not invent unrelated scenery, buildings or landmarks.\nNo text, logo or watermark.",
+    "shot_ids": [
+      1
+    ]
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_002",
+    "name": "教室",
+    "file": "ref_scene_002.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create one photorealistic cinematic environment reference.\n\nORIGINAL USER STORY:\n穿著粉色裙子的女生帶著書去教室上課\n\nRequired location: 教室\n\nSCENE DESCRIPTION:\n- 明亮的教室內部，有桌椅等基本設施。\n- 教室內部座位區，準備開始上課。\n\nENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 教室門\n- MUST be visible: 課桌椅\n- MUST be visible: 教室：上課的教室環境\n- MUST be visible: 黑板\n\nVISUAL CLUES:\n- 穿著粉色裙子的女生拿著書走進教室內部。\n- 穿著粉色裙子的女生坐在教室內上課。\n\nLIGHTING:\nIndoor bright\n\nShow the actual environment needed for the story.\nStatic environmental objects must be visible.\n\nDo not show the main character.\nDo not show movable hand-held props.\nDo not invent unrelated scenery, buildings or landmarks.\nNo text, logo or watermark.\n\nUSER REVISION REQUEST:\n這個女生是去上課的布是老師幫的小朋友上課 他是個學生要去教室上課\nPreserve all other story requirements.",
+    "shot_ids": [
+      2,
+      3
+    ]
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_1",
+    "name": "Shot 1",
+    "file": "keyframe_shot_01.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n穿著粉色裙子的女生帶著書去教室上課\n\nSHOT:\nShot 1 of 3\n\nLOCATION:\n未指定\n\nSCENE DESCRIPTION:\n通往教室的室內空間，環境中性簡潔。\n\nENVIRONMENT ELEMENTS:\n- 走廊\n- 牆壁\n\nACTION THAT MUST BE SHOWN:\n穿著粉色裙子的女生帶著書準備去上課\n\nVISUAL DESCRIPTION:\n穿著粉色裙子的女生手裡拿著書，準備出發去上課。\n\nCHARACTERS:\n- 女生; gender=女; appearance=未指定; clothing=粉色裙子\n\nPROPS AND ANIMALS:\n- 書; description=用來上課的書本; location=char_girl手上; holder=char_girl; status=完整\n\nCAMERA:\nMedium Shot\nEye-level\nStatic\n\nLIGHTING:\nNatural daylight\n\nSTATE BEFORE:\n{\n  \"char_girl\": \"準備出發\",\n  \"prop_book\": \"在女生手上\"\n}\n\nSTATE AFTER:\n{\n  \"char_girl\": \"移動中\",\n  \"prop_book\": \"在女生手上\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 女生\n- Image 1: scene: 未指定\n- Image 2: prop_or_animal: 書\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.",
+    "shot_id": 1,
+    "reference_images_used": [
+      "ref_char_char_girl.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_book.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_2",
+    "name": "Shot 2",
+    "file": "keyframe_shot_02.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n穿著粉色裙子的女生帶著書去教室上課\n\nSHOT:\nShot 2 of 3\n\nLOCATION:\n教室\n\nSCENE DESCRIPTION:\n明亮的教室內部，有桌椅等基本設施。\n\nENVIRONMENT ELEMENTS:\n- 教室門\n- 課桌椅\n\nACTION THAT MUST BE SHOWN:\n穿著粉色裙子的女生帶著書走進教室\n\nVISUAL DESCRIPTION:\n穿著粉色裙子的女生拿著書走進教室內部。\n\nCHARACTERS:\n- 女生; gender=女; appearance=未指定; clothing=粉色裙子\n\nPROPS AND ANIMALS:\n- 書; description=用來上課的書本; location=char_girl手上; holder=char_girl; status=完整\n- 教室; description=上課的教室環境; location=未指定; holder=未指定; status=正常\n\nCAMERA:\nWide Shot\nEye-level\nPan\n\nLIGHTING:\nIndoor bright\n\nSTATE BEFORE:\n{\n  \"char_girl\": \"移動中\",\n  \"prop_book\": \"在女生手上\"\n}\n\nSTATE AFTER:\n{\n  \"char_girl\": \"抵達教室座位\",\n  \"prop_book\": \"在女生手上\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 女生\n- Image 1: scene: 教室\n- Image 2: prop_or_animal: 書\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.\n\nUSER REVISION REQUEST:\n我要的是一個去上課的女大學生 不是小朋友\nPreserve all other story requirements.",
+    "shot_id": 2,
+    "reference_images_used": [
+      "ref_char_char_girl.png",
+      "ref_scene_002.png",
+      "ref_prop_prop_book.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_3",
+    "name": "Shot 3",
+    "file": "keyframe_shot_03.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n穿著粉色裙子的女生帶著書去教室上課\n\nSHOT:\nShot 3 of 3\n\nLOCATION:\n教室\n\nSCENE DESCRIPTION:\n教室內部座位區，準備開始上課。\n\nENVIRONMENT ELEMENTS:\n- 課桌椅\n- 黑板\n\nACTION THAT MUST BE SHOWN:\n穿著粉色裙子的女生帶著書在教室上課\n\nVISUAL DESCRIPTION:\n穿著粉色裙子的女生坐在教室內上課。\n\nCHARACTERS:\n- 女生; gender=女; appearance=未指定; clothing=粉色裙子\n\nPROPS AND ANIMALS:\n- 書; description=用來上課的書本; location=char_girl手上; holder=char_girl; status=完整\n- 教室; description=上課的教室環境; location=未指定; holder=未指定; status=正常\n\nCAMERA:\nClose-up\nEye-level\nStatic\n\nLIGHTING:\nIndoor bright\n\nSTATE BEFORE:\n{\n  \"char_girl\": \"抵達教室座位\",\n  \"prop_book\": \"在女生手上\"\n}\n\nSTATE AFTER:\n{\n  \"char_girl\": \"開始上課\",\n  \"prop_book\": \"使用中\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 女生\n- Image 1: scene: 教室\n- Image 2: prop_or_animal: 書\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.\n\nUSER REVISION REQUEST:\n我是說他整個人面對黑板 不是只有他的頭轉過去面對黑板 她要坐在椅子上阿 或是你給他換個背景圖也型\nPreserve all other story requirements.",
+    "shot_id": 3,
+    "reference_images_used": [
+      "ref_char_char_girl.png",
+      "ref_scene_002.png",
+      "ref_prop_prop_book.png"
+    ],
+    "reference_images_text_only": []
+  }
+]

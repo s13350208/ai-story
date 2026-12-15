@@ -1,0 +1,32 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_1",
+    "name": "男生",
+    "file": "ref_char_char_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create ONE photorealistic live-action character reference.\n\nCharacter:\n男生\n\nGender:\n男\n\nGender requirement:\nCreate exactly ONE adult man. He must clearly appear male. Do not create a woman.\n\nAppearance:\nUse an ordinary natural fictional appearance. Do not invent unusual distinctive features.\n\nExact clothing from the story:\n黑色衣服\n\nCOMPOSITION:\n\nShow the entire person from the top of the head to both feet.\n\nFront-facing view only.\nThe person stands upright and faces directly toward the camera.\nBoth eyes and the entire face must be visible.\nBoth feet must remain inside the image.\nLeave clear empty space above the head and below the feet.\n\nDo not use side profile.\nDo not use rear view.\nDo not crop the head or feet.\nDo not generate multiple people.\n\nPlain light gray studio background.\nSoft, even lighting.\nRealistic human anatomy.\n\nThe clothing color and type must follow the original story.\nDo not replace or omit specified clothing.\n\nNo text, logo, watermark or unrelated objects.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_1",
+    "name": "白色小狗",
+    "file": "ref_prop_prop_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic animal reference image.\n\nAnimal:\n白色小狗\n\nDescription:\n白色毛色的小狗\n\nShow exactly ONE complete animal.\nThe entire head, body and all four legs must be visible.\nUse a natural standing pose.\nShow the face and distinctive features clearly.\n\nDo not include another animal.\nDo not include unrelated people.\nPlain neutral background.\nNo text, logo or watermark.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0
+  }
+]

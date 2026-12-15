@@ -1,0 +1,29 @@
+[
+  {
+    "shot_id": 1,
+    "prompt_text": "Create one coherent cinematic live-action short drama video shot.\n\nSHOT INFORMATION\nShot ID: 1\nShot Sequence: Shot 1 of 3\nDuration: 3.0 seconds\n\nSCENE INFORMATION\nLocation: 未指定\nScene Description: 公寓門口的中性環境，地面為平地，設有公寓門口。\nEnvironment Elements That Must Be Visible:\n- 公寓門口地面\nVisual Description: 穿著黃色制服的外送員手持紙箱包裹，走向公寓門口。\nLighting: Natural daylight\n\nCHARACTER INFORMATION\nCharacter ID: char_1\nName: 外送員\nGender: 未指定\nAppearance: 未指定\nClothing: 黃色制服\n\nPROP / ANIMAL INFORMATION\nProp ID: prop_1\nName: 紙箱包裹\nDescription: 一個紙箱包裹，外觀未指定\nCurrent Holder: char_1\nCurrent Location: 外送員手上\nStatus: 未拆封\nFixed In Scene: False\n\nProp ID: prop_2\nName: 公寓門口地面\nDescription: 公寓門口前方的平坦地面，外觀未指定\nCurrent Holder: 未指定\nCurrent Location: 公寓門口\nStatus: 乾淨\nFixed In Scene: True\n\nACTION DESCRIPTION\nMain Action: 外送員拿著紙箱包裹走向公寓門口\nCharacter Expressions:\nchar_1: 中性\n\nCAMERA INFORMATION\nShot Type: Medium Shot\nCamera Angle: Eye-level\nCamera Movement: Panning\n\nCONTINUITY INFORMATION\nState Before: {'char_1': '站立', 'prop_1': '外送員手上', 'prop_2': '公寓門口'}\nState After: {'char_1': '站立於公寓門口', 'prop_1': '外送員手上', 'prop_2': '公寓門口'}\n\nContinuity Requirements:\n1. Maintain the same character identity and exact clothing.\n2. Preserve the specified colors and object designs.\n3. Show the required environment and story objects.\n4. Preserve the action and its physical sequence.\n5. Do not add unrelated people, props, animals or events.\n6. Do not treat a location such as a classroom as a handheld prop.\n7. Keep the shot consistent with the storyboard keyframe.\n\nVIDEO TOOL\nTool Name: Veo_Mock\nControl Mode: reference_image\nStoryboard keyframe to use if reference images are supported:\nkeyframe_shot_01.png\n\nGenerate one coherent cinematic shot.",
+    "control_mode": "reference_image",
+    "required_assets": [
+      "keyframe_shot_01.png"
+    ],
+    "unsatisfiable_constraints": []
+  },
+  {
+    "shot_id": 2,
+    "prompt_text": "Create one coherent cinematic live-action short drama video shot.\n\nSHOT INFORMATION\nShot ID: 2\nShot Sequence: Shot 2 of 3\nDuration: 3.0 seconds\n\nSCENE INFORMATION\nLocation: 未指定\nScene Description: 公寓門口的近景環境，著重於外送員與地面之間的動作。\nEnvironment Elements That Must Be Visible:\n- 公寓門口地面\nVisual Description: 穿著黃色制服的外送員彎腰將手上的紙箱包裹放置在公寓門口的地上。\nLighting: Natural daylight\n\nCHARACTER INFORMATION\nCharacter ID: char_1\nName: 外送員\nGender: 未指定\nAppearance: 未指定\nClothing: 黃色制服\n\nPROP / ANIMAL INFORMATION\nProp ID: prop_1\nName: 紙箱包裹\nDescription: 一個紙箱包裹，外觀未指定\nCurrent Holder: char_1\nCurrent Location: 外送員手上\nStatus: 未拆封\nFixed In Scene: False\n\nProp ID: prop_2\nName: 公寓門口地面\nDescription: 公寓門口前方的平坦地面，外觀未指定\nCurrent Holder: 未指定\nCurrent Location: 公寓門口\nStatus: 乾淨\nFixed In Scene: True\n\nACTION DESCRIPTION\nMain Action: 外送員把紙箱包裹放在公寓門口的地上\nCharacter Expressions:\nchar_1: 專注\n\nCAMERA INFORMATION\nShot Type: Close-up\nCamera Angle: High Angle\nCamera Movement: Tilting down\n\nCONTINUITY INFORMATION\nState Before: {'char_1': '站立於公寓門口', 'prop_1': '外送員手上', 'prop_2': '公寓門口'}\nState After: {'char_1': '站立於公寓門口', 'prop_1': '公寓門口地上', 'prop_2': '公寓門口'}\n\nContinuity Requirements:\n1. Maintain the same character identity and exact clothing.\n2. Preserve the specified colors and object designs.\n3. Show the required environment and story objects.\n4. Preserve the action and its physical sequence.\n5. Do not add unrelated people, props, animals or events.\n6. Do not treat a location such as a classroom as a handheld prop.\n7. Keep the shot consistent with the storyboard keyframe.\n\nVIDEO TOOL\nTool Name: Veo_Mock\nControl Mode: reference_image\nStoryboard keyframe to use if reference images are supported:\nkeyframe_shot_02.png\n\nGenerate one coherent cinematic shot.",
+    "control_mode": "reference_image",
+    "required_assets": [
+      "keyframe_shot_02.png"
+    ],
+    "unsatisfiable_constraints": []
+  },
+  {
+    "shot_id": 3,
+    "prompt_text": "Create one coherent cinematic live-action short drama video shot.\n\nSHOT INFORMATION\nShot ID: 3\nShot Sequence: Shot 3 of 3\nDuration: 3.0 seconds\n\nSCENE INFORMATION\nLocation: 未指定\nScene Description: 公寓門口的鏡頭，紙箱包裹已放置在地上。\nEnvironment Elements That Must Be Visible:\n- 公寓門口地面\nVisual Description: 紙箱包裹靜靜地放置在公寓門口的地上，外送員完成動作。\nLighting: Natural daylight\n\nCHARACTER INFORMATION\nCharacter ID: char_1\nName: 外送員\nGender: 未指定\nAppearance: 未指定\nClothing: 黃色制服\n\nPROP / ANIMAL INFORMATION\nProp ID: prop_1\nName: 紙箱包裹\nDescription: 一個紙箱包裹，外觀未指定\nCurrent Holder: char_1\nCurrent Location: 外送員手上\nStatus: 未拆封\nFixed In Scene: False\n\nProp ID: prop_2\nName: 公寓門口地面\nDescription: 公寓門口前方的平坦地面，外觀未指定\nCurrent Holder: 未指定\nCurrent Location: 公寓門口\nStatus: 乾淨\nFixed In Scene: True\n\nACTION DESCRIPTION\nMain Action: 外送員放置包裹後起身或停留\nCharacter Expressions:\nchar_1: 平靜\n\nCAMERA INFORMATION\nShot Type: Wide Shot\nCamera Angle: Eye-level\nCamera Movement: Static\n\nCONTINUITY INFORMATION\nState Before: {'char_1': '站立於公寓門口', 'prop_1': '公寓門口地上', 'prop_2': '公寓門口'}\nState After: {'char_1': '站立於公寓門口', 'prop_1': '公寓門口地上', 'prop_2': '公寓門口'}\n\nContinuity Requirements:\n1. Maintain the same character identity and exact clothing.\n2. Preserve the specified colors and object designs.\n3. Show the required environment and story objects.\n4. Preserve the action and its physical sequence.\n5. Do not add unrelated people, props, animals or events.\n6. Do not treat a location such as a classroom as a handheld prop.\n7. Keep the shot consistent with the storyboard keyframe.\n\nVIDEO TOOL\nTool Name: Veo_Mock\nControl Mode: reference_image\nStoryboard keyframe to use if reference images are supported:\nkeyframe_shot_03.png\n\nGenerate one coherent cinematic shot.",
+    "control_mode": "reference_image",
+    "required_assets": [
+      "keyframe_shot_03.png"
+    ],
+    "unsatisfiable_constraints": []
+  }
+]

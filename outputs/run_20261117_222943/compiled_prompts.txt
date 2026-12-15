@@ -1,0 +1,305 @@
+========== SHOT 1 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+1
+
+Shot Sequence:
+Shot 1 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+街道
+
+Visual Description:
+女主穿著白色衣服和黑色褲子，出現在街道上準備逛街
+
+Lighting:
+未指定
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女主
+Appearance: 未指定
+Clothing: 白色衣服和黑色褲子
+
+
+====================================
+PROP INFORMATION
+====================================
+
+No prop information specified.
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+女主開始走進逛街的街道
+
+Character Expressions:
+char_1: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Wide Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Tracking
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'clothing': '白色衣服和黑色褲子', 'location': '街道入口'}
+
+State After:
+{'clothing': '白色衣服和黑色褲子', 'location': '街道中段'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.
+
+========== SHOT 2 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+2
+
+Shot Sequence:
+Shot 2 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+街道
+
+Visual Description:
+女主穿著白色衣服和黑色褲子，在街道上逛街並觀看四周
+
+Lighting:
+未指定
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女主
+Appearance: 未指定
+Clothing: 白色衣服和黑色褲子
+
+
+====================================
+PROP INFORMATION
+====================================
+
+No prop information specified.
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+女主在街道上漫步逛街
+
+Character Expressions:
+char_1: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Medium Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'clothing': '白色衣服和黑色褲子', 'location': '街道中段'}
+
+State After:
+{'clothing': '白色衣服和黑色褲子', 'location': '街道前方'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.
+
+========== SHOT 3 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+3
+
+Shot Sequence:
+Shot 3 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+街道
+
+Visual Description:
+女主穿著白色衣服和黑色褲子，在街道的另一端停下
+
+Lighting:
+未指定
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女主
+Appearance: 未指定
+Clothing: 白色衣服和黑色褲子
+
+
+====================================
+PROP INFORMATION
+====================================
+
+No prop information specified.
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+女主結束逛街並停下腳步
+
+Character Expressions:
+char_1: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Close-up
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'clothing': '白色衣服和黑色褲子', 'location': '街道前方'}
+
+State After:
+{'clothing': '白色衣服和黑色褲子', 'location': '街道終點'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.

@@ -1,0 +1,98 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_1",
+    "name": "女生",
+    "file": "ref_char_char_1.png",
+    "status": "failed",
+    "review_status": "pending_review",
+    "review_note": "",
+    "prompt": "Create a photorealistic live-action character reference image.\n\nCHARACTER INFORMATION:\n\nCharacter name:\n女生\n\nCharacter ID:\nchar_1\n\nGender:\n女\n\nGender requirements:\nCreate exactly ONE adult female person. The person must clearly appear female. Do not generate a male person.\n\nAPPEARANCE REQUIREMENTS:\n\n穿著白色裙子\n\nEXACT CLOTHING DESCRIPTION FROM THE ORIGINAL STORY:\n\n白色裙子\n\n\nMANDATORY CLOTHING COLOR: white. The specified clothing must clearly show the required color. Do not substitute another color.\n\nCOMPOSITION REQUIREMENTS:\n\n\nShow exactly ONE person in a complete full-body portrait.\n\nThe person must stand upright and face directly toward the camera.\n\nFRONT-FACING VIEW ONLY.\n\nThe entire head, face, hair, neck, shoulders, arms, hands,\ntorso, legs, and both feet must be visible inside the image.\n\nLeave enough space above the head and below both feet.\n\nThe person must be positioned in the center of the image.\n\nDo not crop the head.\nDo not crop the feet.\nDo not use a side profile.\nDo not use a rear view.\nDo not use a half-body portrait.\nDo not generate multiple people.\nDo not add another man or woman.\n\nUse a neutral standing pose.\n\nUse a plain light gray studio background.\nUse soft, even photography lighting.\nMaintain realistic human anatomy and proportions.\n\n\nIMPORTANT RESTRICTIONS:\n\n1. Generate exactly one person.\n2. Follow the specified gender.\n3. Preserve the specified clothing.\n4. Do not change the clothing color.\n5. Do not add another person.\n6. Do not add unrelated objects.\n7. Do not add text, logos or watermarks.\n\nThis image will be the canonical character reference\nfor every shot in the same story.",
+    "error": "Pollinations API 錯誤 HTTP 402: Your paid balance is empty, and this model uses the paid balance only. Top up (https://enter.pollinations.ai/top-up?ref=agent_low_balance_topup)."
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_1",
+    "name": "包包",
+    "file": "ref_prop_prop_1.png",
+    "status": "failed",
+    "review_status": "pending_review",
+    "review_note": "",
+    "prompt": "Create a photorealistic isolated object reference image.\n\nObject name: 包包\nDescription from the story: 女生手上拿著的包包\nOriginal owner: char_1\nCurrent holder: char_1\nCurrent wearer: 未指定\nCurrent location: char_1手上\nCurrent status: 正常\n\nShow one complete object only. Make its shape, material, color and distinctive\ndetails easy to inspect. Plain light gray studio background.\nDo not add people, hands, text, watermark or unrelated objects.\nThis is the canonical object reference for every shot.",
+    "is_fixed_in_scene": false,
+    "error": "Pollinations API 錯誤 HTTP 402: Your paid balance is empty, and this model uses the paid balance only. Top up (https://enter.pollinations.ai/top-up?ref=agent_low_balance_topup)."
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_2",
+    "name": "教室",
+    "file": "ref_prop_prop_2.png",
+    "status": "failed",
+    "review_status": "pending_review",
+    "review_note": "",
+    "prompt": "Create a photorealistic isolated object reference image.\n\nObject name: 教室\nDescription from the story: 上課的地點\nOriginal owner: 未指定\nCurrent holder: 未指定\nCurrent wearer: 未指定\nCurrent location: 未指定\nCurrent status: 正常\n\nShow one complete object only. Make its shape, material, color and distinctive\ndetails easy to inspect. Plain light gray studio background.\nDo not add people, hands, text, watermark or unrelated objects.\nThis is the canonical object reference for every shot.",
+    "is_fixed_in_scene": true,
+    "error": "Pollinations API 錯誤 HTTP 402: Your paid balance is empty, and this model uses the paid balance only. Top up (https://enter.pollinations.ai/top-up?ref=agent_low_balance_topup)."
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_001",
+    "name": "未指定",
+    "file": "ref_scene_001.png",
+    "status": "failed",
+    "review_status": "pending_review",
+    "review_note": "",
+    "prompt": "Create a photorealistic cinematic ENVIRONMENT reference image.\n\nORIGINAL USER STORY:\n穿著白色裙子的女生手上拿著包包走去教室上課\n\nThe exact location was NOT specified. Use a simple, neutral, non-distinct setting that only supports the described action. Do not invent a historic street, temple, mountain village, traditional architecture, famous landmark, or specific city.\n\nSCENE DESCRIPTION:\n- 女生準備前往教室的起點\n- 前往教室的移動過程\n\nVISUAL CLUES FROM THE STORYBOARD:\n- 穿著白色裙子的女生手上拿著包包，準備開始移動\n- 穿著白色裙子的女生手上拿著包包，邁步向前走\n\nFIXED ENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\nNo fixed environmental object was specified.\n\nLIGHTING:\nNatural daylight\n\nShow the environment and the fixed environmental elements listed above.\nA fixed object such as a public trash bin MUST be clearly recognizable when listed.\nDo not show the main characters or movable hand-held props.\nDo not invent unrelated buildings, cultural architecture, scenery, landmarks,\nvehicles, shops, signs, or decorative objects.\nUse a coherent, ordinary environment suitable for the described action.\nNo text, no logos, no watermark, no collage.",
+    "shot_ids": [
+      1,
+      2
+    ],
+    "fixed_reference_images": [],
+    "error": "Pollinations API 錯誤 HTTP 402: Your paid balance is empty, and this model uses the paid balance only. Top up (https://enter.pollinations.ai/top-up?ref=agent_low_balance_topup)."
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_002",
+    "name": "教室",
+    "file": "ref_scene_002.png",
+    "status": "failed",
+    "review_status": "pending_review",
+    "review_note": "",
+    "prompt": "Create a photorealistic cinematic ENVIRONMENT reference image.\n\nORIGINAL USER STORY:\n穿著白色裙子的女生手上拿著包包走去教室上課\n\nSpecified location: 教室\n\nSCENE DESCRIPTION:\n- 教室內部\n\nVISUAL CLUES FROM THE STORYBOARD:\n- 穿著白色裙子的女生手上拿著包包，走進教室\n\nFIXED ENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 教室\n- MUST be visible: 教室：上課的地點\n\nLIGHTING:\nNatural daylight\n\nShow the environment and the fixed environmental elements listed above.\nA fixed object such as a public trash bin MUST be clearly recognizable when listed.\nDo not show the main characters or movable hand-held props.\nDo not invent unrelated buildings, cultural architecture, scenery, landmarks,\nvehicles, shops, signs, or decorative objects.\nUse a coherent, ordinary environment suitable for the described action.\nNo text, no logos, no watermark, no collage.",
+    "shot_ids": [
+      3
+    ],
+    "fixed_reference_images": [],
+    "error": "Pollinations API 錯誤 HTTP 402: Your paid balance is empty, and this model uses the paid balance only. Top up (https://enter.pollinations.ai/top-up?ref=agent_low_balance_topup)."
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_1",
+    "name": "Shot 1",
+    "file": "keyframe_shot_01.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考素材未通過審核或生成失敗：場景參考圖：未指定、人物參考圖：女生、道具／動物參考圖：包包",
+    "shot_id": 1
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_2",
+    "name": "Shot 2",
+    "file": "keyframe_shot_02.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考素材未通過審核或生成失敗：場景參考圖：未指定、人物參考圖：女生、道具／動物參考圖：包包",
+    "shot_id": 2
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_3",
+    "name": "Shot 3",
+    "file": "keyframe_shot_03.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考素材未通過審核或生成失敗：場景參考圖：教室、人物參考圖：女生、道具／動物參考圖：包包、道具／動物參考圖：教室",
+    "shot_id": 3
+  }
+]

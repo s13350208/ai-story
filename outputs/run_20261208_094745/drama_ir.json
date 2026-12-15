@@ -1,0 +1,142 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "男生",
+      "gender": "男",
+      "appearance": "未指定",
+      "current_clothing": "黑色衣服"
+    },
+    "char_2": {
+      "character_id": "char_2",
+      "name": "小狗",
+      "gender": "未指定",
+      "appearance": "白色小狗",
+      "current_clothing": "未指定"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "狗繩",
+      "description": "牽引白色小狗的狗繩，外觀未指定",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
+      "current_wearer": "未指定",
+      "current_location": "公園",
+      "status": "使用中",
+      "is_fixed_in_scene": false
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "公園",
+      "scene_description": "公園戶外環境",
+      "environment_elements": [
+        "公園"
+      ],
+      "character_ids": [
+        "char_1",
+        "char_2"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿黑色衣服的男生帶著白色小狗和狗繩出現在公園",
+      "visual_description": "穿黑色衣服的男生手持狗繩，牽著白色小狗出現在公園",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜",
+        "char_2": "愉悅"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "準備散步",
+        "char_2": "準備散步",
+        "prop_1": "手持中"
+      },
+      "state_after": {
+        "char_1": "開始散步",
+        "char_2": "開始散步",
+        "prop_1": "使用中"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "公園",
+      "scene_description": "公園戶外環境",
+      "environment_elements": [
+        "公園"
+      ],
+      "character_ids": [
+        "char_1",
+        "char_2"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿黑色衣服的男生帶著白色小狗和狗繩在公園散步",
+      "visual_description": "穿黑色衣服的男生手握狗繩，帶著白色小狗在公園散步",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Tracking",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "放鬆",
+        "char_2": "活潑"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "開始散步",
+        "char_2": "開始散步",
+        "prop_1": "使用中"
+      },
+      "state_after": {
+        "char_1": "散步中",
+        "char_2": "散步中",
+        "prop_1": "使用中"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "公園",
+      "scene_description": "公園戶外環境",
+      "environment_elements": [
+        "公園"
+      ],
+      "character_ids": [
+        "char_1",
+        "char_2"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿黑色衣服的男生帶著白色小狗和狗繩完成公園散步",
+      "visual_description": "穿黑色衣服的男生與白色小狗在公園結束散步",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "微笑",
+        "char_2": "安靜"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "散步中",
+        "char_2": "散步中",
+        "prop_1": "使用中"
+      },
+      "state_after": {
+        "char_1": "散步結束",
+        "char_2": "散步結束",
+        "prop_1": "持有中"
+      }
+    }
+  ]
+}

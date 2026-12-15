@@ -1,0 +1,121 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "男生",
+      "appearance": "未指定",
+      "current_clothing": "灰色衣服"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "垃圾",
+      "description": "一包垃圾",
+      "original_owner": "男生",
+      "current_holder": "男生",
+      "current_wearer": "未指定",
+      "current_location": "手裡",
+      "status": "待丟棄"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "未指定",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "男生拿著垃圾準備出發",
+      "visual_description": "A man wearing grey clothes is holding garbage, standing indoors and preparing to walk.",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "未指定",
+      "state_before": {
+        "clothing": "灰色衣服",
+        "prop_holder": "男生",
+        "prop_location": "手裡",
+        "prop_status": "待丟棄"
+      },
+      "state_after": {
+        "clothing": "灰色衣服",
+        "prop_holder": "男生",
+        "prop_location": "手裡",
+        "prop_status": "待丟棄"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "未指定",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "男生拿著垃圾走去倒垃圾",
+      "visual_description": "A man wearing grey clothes is walking while holding garbage in his hand.",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Tracking",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "未指定",
+      "state_before": {
+        "clothing": "灰色衣服",
+        "prop_holder": "男生",
+        "prop_location": "手裡",
+        "prop_status": "待丟棄"
+      },
+      "state_after": {
+        "clothing": "灰色衣服",
+        "prop_holder": "男生",
+        "prop_location": "垃圾桶",
+        "prop_status": "已丟棄"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "未指定",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "男生完成倒垃圾的動作",
+      "visual_description": "A man wearing grey clothes finishes throwing the garbage and stands by the trash can.",
+      "shot_type": "Close-up",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "未指定",
+      "state_before": {
+        "clothing": "灰色衣服",
+        "prop_holder": "男生",
+        "prop_location": "垃圾桶",
+        "prop_status": "已丟棄"
+      },
+      "state_after": {
+        "clothing": "灰色衣服",
+        "prop_holder": "男生",
+        "prop_location": "垃圾桶",
+        "prop_status": "已丟棄"
+      }
+    }
+  ]
+}

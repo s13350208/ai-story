@@ -1,0 +1,332 @@
+========== SHOT 1 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+1
+
+Shot Sequence:
+Shot 1 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+未指定
+
+Visual Description:
+A male character wearing grey clothes stands with a dog, preparing for a walk.
+
+Lighting:
+Natural daylight
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 男性
+Appearance: 未指定
+Clothing: 灰色衣服
+
+
+====================================
+PROP INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 狗
+Description: 一隻一起散步的狗
+Original Owner: 未指定
+Current Holder: 未指定
+Current Wearer: 未指定
+Current Location: 男性身旁
+Status: 散步中
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+灰色衣服的男性與狗準備開始散步
+
+Character Expressions:
+char_1: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Wide Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'clothing': '灰色衣服', 'dog_status': '準備散步'}
+
+State After:
+{'clothing': '灰色衣服', 'dog_status': '準備散步'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.
+
+========== SHOT 2 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+2
+
+Shot Sequence:
+Shot 2 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+未指定
+
+Visual Description:
+A male character wearing grey clothes is walking together with a dog.
+
+Lighting:
+Natural daylight
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 男性
+Appearance: 未指定
+Clothing: 灰色衣服
+
+
+====================================
+PROP INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 狗
+Description: 一隻一起散步的狗
+Original Owner: 未指定
+Current Holder: 未指定
+Current Wearer: 未指定
+Current Location: 男性身旁
+Status: 散步中
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+灰色衣服的男性與狗一起去散步，向前走動
+
+Character Expressions:
+char_1: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Medium Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Tracking
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'clothing': '灰色衣服', 'dog_status': '準備散步'}
+
+State After:
+{'clothing': '灰色衣服', 'dog_status': '散步中'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.
+
+========== SHOT 3 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+3
+
+Shot Sequence:
+Shot 3 of 3
+
+Duration:
+5.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+未指定
+
+Visual Description:
+A male character wearing grey clothes continues walking with the dog, completing the walk.
+
+Lighting:
+Natural daylight
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 男性
+Appearance: 未指定
+Clothing: 灰色衣服
+
+
+====================================
+PROP INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 狗
+Description: 一隻一起散步的狗
+Original Owner: 未指定
+Current Holder: 未指定
+Current Wearer: 未指定
+Current Location: 男性身旁
+Status: 散步中
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+灰色衣服的男性與狗繼續散步並完成這段路程
+
+Character Expressions:
+char_1: 未指定
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Medium Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'clothing': '灰色衣服', 'dog_status': '散步中'}
+
+State After:
+{'clothing': '灰色衣服', 'dog_status': '散步完成'}
+
+Continuity Requirements:
+
+1. Maintain consistent character identity.
+2. Maintain consistent facial appearance.
+3. Maintain consistent clothing colors and styles.
+4. Maintain consistent prop identity and ownership.
+5. Preserve the specified action and scene information.
+6. Do not introduce unrelated characters or events.
+7. Do not arbitrarily change the location.
+8. Make the action visually clear and physically coherent.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Generate one coherent cinematic shot.

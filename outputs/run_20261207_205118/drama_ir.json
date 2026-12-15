@@ -1,0 +1,139 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_girl": {
+      "character_id": "char_girl",
+      "name": "女生",
+      "gender": "女",
+      "appearance": "未指定",
+      "current_clothing": "粉色裙子"
+    }
+  },
+  "props": {
+    "prop_book": {
+      "prop_id": "prop_book",
+      "name": "書",
+      "description": "用來上課的書本",
+      "original_owner": "char_girl",
+      "current_holder": "char_girl",
+      "current_wearer": "未指定",
+      "current_location": "char_girl手上",
+      "status": "完整",
+      "is_fixed_in_scene": false
+    },
+    "prop_classroom": {
+      "prop_id": "prop_classroom",
+      "name": "教室",
+      "description": "上課的教室環境",
+      "original_owner": "未指定",
+      "current_holder": "未指定",
+      "current_wearer": "未指定",
+      "current_location": "未指定",
+      "status": "正常",
+      "is_fixed_in_scene": true
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "未指定",
+      "scene_description": "通往教室的室內空間，環境中性簡潔。",
+      "environment_elements": [
+        "走廊",
+        "牆壁"
+      ],
+      "character_ids": [
+        "char_girl"
+      ],
+      "prop_ids": [
+        "prop_book"
+      ],
+      "action": "穿著粉色裙子的女生帶著書準備去上課",
+      "visual_description": "穿著粉色裙子的女生手裡拿著書，準備出發去上課。",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_girl": "平靜"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_girl": "準備出發",
+        "prop_book": "在女生手上"
+      },
+      "state_after": {
+        "char_girl": "移動中",
+        "prop_book": "在女生手上"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "教室",
+      "scene_description": "明亮的教室內部，有桌椅等基本設施。",
+      "environment_elements": [
+        "教室門",
+        "課桌椅"
+      ],
+      "character_ids": [
+        "char_girl"
+      ],
+      "prop_ids": [
+        "prop_book",
+        "prop_classroom"
+      ],
+      "action": "穿著粉色裙子的女生帶著書走進教室",
+      "visual_description": "穿著粉色裙子的女生拿著書走進教室內部。",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Pan",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_girl": "專注"
+      },
+      "lighting": "Indoor bright",
+      "state_before": {
+        "char_girl": "移動中",
+        "prop_book": "在女生手上"
+      },
+      "state_after": {
+        "char_girl": "抵達教室座位",
+        "prop_book": "在女生手上"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "教室",
+      "scene_description": "教室內部座位區，準備開始上課。",
+      "environment_elements": [
+        "課桌椅",
+        "黑板"
+      ],
+      "character_ids": [
+        "char_girl"
+      ],
+      "prop_ids": [
+        "prop_book",
+        "prop_classroom"
+      ],
+      "action": "穿著粉色裙子的女生帶著書在教室上課",
+      "visual_description": "穿著粉色裙子的女生坐在教室內上課。",
+      "shot_type": "Close-up",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_girl": "認真"
+      },
+      "lighting": "Indoor bright",
+      "state_before": {
+        "char_girl": "抵達教室座位",
+        "prop_book": "在女生手上"
+      },
+      "state_after": {
+        "char_girl": "開始上課",
+        "prop_book": "使用中"
+      }
+    }
+  ]
+}

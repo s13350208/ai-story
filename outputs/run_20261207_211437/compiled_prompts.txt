@@ -1,0 +1,212 @@
+========== SHOT 1 ==========
+Create one coherent cinematic live-action short drama video shot.
+
+SHOT INFORMATION
+Shot ID: 1
+Shot Sequence: Shot 1 of 3
+Duration: 4.0 seconds
+
+SCENE INFORMATION
+Location: 未指定
+Scene Description: 穿著紅色外套的男生準備帶小狗出門散步的初始場景
+Environment Elements That Must Be Visible:
+- 地面
+Visual Description: 穿著紅色外套的男生站在畫面中，身旁站著他的小狗，手中拿著牽繩準備出發。
+Lighting: Natural daylight
+
+CHARACTER INFORMATION
+Character ID: char_1
+Name: 男生
+Gender: 男
+Appearance: 未指定
+Clothing: 未指定
+
+PROP / ANIMAL INFORMATION
+Prop ID: prop_1
+Name: 小狗
+Description: 未指定外觀的小狗
+Current Holder: char_1
+Current Location: 未指定
+Status: 伴隨散步中
+Fixed In Scene: False
+
+Prop ID: prop_2
+Name: 牽繩
+Description: 連接男生與小狗的牽繩，外觀未指定
+Current Holder: char_1
+Current Location: 未指定
+Status: 使用中
+Fixed In Scene: False
+
+ACTION DESCRIPTION
+Main Action: 穿著紅色外套的男生準備牽著他的小狗出發散步
+Character Expressions:
+char_1: 微笑
+
+CAMERA INFORMATION
+Shot Type: Medium Shot
+Camera Angle: Eye-level
+Camera Movement: Static
+
+CONTINUITY INFORMATION
+State Before: {'char_1': '準備散步', 'prop_1': '準備出發', 'prop_2': '準備使用'}
+State After: {'char_1': '開始散步', 'prop_1': '同行中', 'prop_2': '使用中'}
+
+Continuity Requirements:
+1. Maintain the same character identity and exact clothing.
+2. Preserve the specified colors and object designs.
+3. Show the required environment and story objects.
+4. Preserve the action and its physical sequence.
+5. Do not add unrelated people, props, animals or events.
+6. Do not treat a location such as a classroom as a handheld prop.
+7. Keep the shot consistent with the storyboard keyframe.
+
+VIDEO TOOL
+Tool Name: Veo_Mock
+Control Mode: reference_image
+Storyboard keyframe to use if reference images are supported:
+keyframe_shot_01.png
+
+Generate one coherent cinematic shot.
+
+========== SHOT 2 ==========
+Create one coherent cinematic live-action short drama video shot.
+
+SHOT INFORMATION
+Shot ID: 2
+Shot Sequence: Shot 2 of 3
+Duration: 5.0 seconds
+
+SCENE INFORMATION
+Location: 未指定
+Scene Description: 穿著紅色外套的男生牽著小狗在路上散步的中段過程
+Environment Elements That Must Be Visible:
+- 道路
+Visual Description: 穿著紅色外套的男生手握牽繩，牽著小狗向前行走，畫面呈現散步的動態過程。
+Lighting: Natural daylight
+
+CHARACTER INFORMATION
+Character ID: char_1
+Name: 男生
+Gender: 男
+Appearance: 未指定
+Clothing: 未指定
+
+PROP / ANIMAL INFORMATION
+Prop ID: prop_1
+Name: 小狗
+Description: 未指定外觀的小狗
+Current Holder: char_1
+Current Location: 未指定
+Status: 伴隨散步中
+Fixed In Scene: False
+
+Prop ID: prop_2
+Name: 牽繩
+Description: 連接男生與小狗的牽繩，外觀未指定
+Current Holder: char_1
+Current Location: 未指定
+Status: 使用中
+Fixed In Scene: False
+
+ACTION DESCRIPTION
+Main Action: 穿著紅色外套的男生牽著他的小狗一起往前散步
+Character Expressions:
+char_1: 放鬆
+
+CAMERA INFORMATION
+Shot Type: Full Shot
+Camera Angle: Eye-level
+Camera Movement: Tracking
+
+CONTINUITY INFORMATION
+State Before: {'char_1': '開始散步', 'prop_1': '同行中', 'prop_2': '使用中'}
+State After: {'char_1': '持續散步', 'prop_1': '持續同行', 'prop_2': '持續使用'}
+
+Continuity Requirements:
+1. Maintain the same character identity and exact clothing.
+2. Preserve the specified colors and object designs.
+3. Show the required environment and story objects.
+4. Preserve the action and its physical sequence.
+5. Do not add unrelated people, props, animals or events.
+6. Do not treat a location such as a classroom as a handheld prop.
+7. Keep the shot consistent with the storyboard keyframe.
+
+VIDEO TOOL
+Tool Name: Veo_Mock
+Control Mode: reference_image
+Storyboard keyframe to use if reference images are supported:
+keyframe_shot_02.png
+
+Generate one coherent cinematic shot.
+
+========== SHOT 3 ==========
+Create one coherent cinematic live-action short drama video shot.
+
+SHOT INFORMATION
+Shot ID: 3
+Shot Sequence: Shot 3 of 3
+Duration: 4.0 seconds
+
+SCENE INFORMATION
+Location: 未指定
+Scene Description: 穿著紅色外套的男生完成散步過程的結尾畫面
+Environment Elements That Must Be Visible:
+- 道路
+Visual Description: 穿著紅色外套的男生與小狗結束散步並肩而立，畫面定格。
+Lighting: Natural daylight
+
+CHARACTER INFORMATION
+Character ID: char_1
+Name: 男生
+Gender: 男
+Appearance: 未指定
+Clothing: 未指定
+
+PROP / ANIMAL INFORMATION
+Prop ID: prop_1
+Name: 小狗
+Description: 未指定外觀的小狗
+Current Holder: char_1
+Current Location: 未指定
+Status: 伴隨散步中
+Fixed In Scene: False
+
+Prop ID: prop_2
+Name: 牽繩
+Description: 連接男生與小狗的牽繩，外觀未指定
+Current Holder: char_1
+Current Location: 未指定
+Status: 使用中
+Fixed In Scene: False
+
+ACTION DESCRIPTION
+Main Action: 穿著紅色外套的男生牽著他的小狗結束散步行程
+Character Expressions:
+char_1: 愉快
+
+CAMERA INFORMATION
+Shot Type: Medium Shot
+Camera Angle: Eye-level
+Camera Movement: Static
+
+CONTINUITY INFORMATION
+State Before: {'char_1': '持續散步', 'prop_1': '持續同行', 'prop_2': '持續使用'}
+State After: {'char_1': '完成散步', 'prop_1': '散步完成', 'prop_2': '使用完成'}
+
+Continuity Requirements:
+1. Maintain the same character identity and exact clothing.
+2. Preserve the specified colors and object designs.
+3. Show the required environment and story objects.
+4. Preserve the action and its physical sequence.
+5. Do not add unrelated people, props, animals or events.
+6. Do not treat a location such as a classroom as a handheld prop.
+7. Keep the shot consistent with the storyboard keyframe.
+
+VIDEO TOOL
+Tool Name: Veo_Mock
+Control Mode: reference_image
+Storyboard keyframe to use if reference images are supported:
+keyframe_shot_03.png
+
+Generate one coherent cinematic shot.

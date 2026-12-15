@@ -1,0 +1,94 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "女生",
+      "gender": "female",
+      "appearance": "未指定",
+      "current_clothing": "粉色衣服"
+    }
+  },
+  "props": {},
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "公園外圍",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [],
+      "action": "女生準備前往公園散步",
+      "visual_description": "A female character wearing pink clothes prepares to go for a walk.",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "clothing": "粉色衣服",
+        "location": "公園外圍"
+      },
+      "state_after": {
+        "clothing": "粉色衣服",
+        "location": "公園外圍"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "公園小徑",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [],
+      "action": "女生在公園內散步",
+      "visual_description": "A female character wearing pink clothes is walking in the park.",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Tracking",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "clothing": "粉色衣服",
+        "location": "公園外圍"
+      },
+      "state_after": {
+        "clothing": "粉色衣服",
+        "location": "公園小徑"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "公園內部",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [],
+      "action": "女生繼續在公園散步享受悠閒時光",
+      "visual_description": "A female character wearing pink clothes continues walking through the park.",
+      "shot_type": "Medium Close-up",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "clothing": "粉色衣服",
+        "location": "公園小徑"
+      },
+      "state_after": {
+        "clothing": "粉色衣服",
+        "location": "公園內部",
+        "status": "散步中"
+      }
+    }
+  ]
+}

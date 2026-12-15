@@ -1,0 +1,143 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "外送員",
+      "gender": "未指定",
+      "appearance": "未指定",
+      "current_clothing": "黃色制服"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "紙箱包裹",
+      "description": "一個紙箱包裹，外觀未指定",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
+      "current_wearer": "未指定",
+      "current_location": "外送員手上",
+      "status": "未拆封",
+      "is_fixed_in_scene": false
+    },
+    "prop_2": {
+      "prop_id": "prop_2",
+      "name": "公寓門口地面",
+      "description": "公寓門口前方的平坦地面，外觀未指定",
+      "original_owner": "未指定",
+      "current_holder": "未指定",
+      "current_wearer": "未指定",
+      "current_location": "公寓門口",
+      "status": "乾淨",
+      "is_fixed_in_scene": true
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "未指定",
+      "scene_description": "公寓門口的中性環境，地面為平地，設有公寓門口。",
+      "environment_elements": [
+        "公寓門口地面"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "外送員拿著紙箱包裹走向公寓門口",
+      "visual_description": "穿著黃色制服的外送員手持紙箱包裹，走向公寓門口。",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Panning",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "中性"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "站立",
+        "prop_1": "外送員手上",
+        "prop_2": "公寓門口"
+      },
+      "state_after": {
+        "char_1": "站立於公寓門口",
+        "prop_1": "外送員手上",
+        "prop_2": "公寓門口"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "未指定",
+      "scene_description": "公寓門口的近景環境，著重於外送員與地面之間的動作。",
+      "environment_elements": [
+        "公寓門口地面"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "外送員把紙箱包裹放在公寓門口的地上",
+      "visual_description": "穿著黃色制服的外送員彎腰將手上的紙箱包裹放置在公寓門口的地上。",
+      "shot_type": "Close-up",
+      "camera_angle": "High Angle",
+      "camera_movement": "Tilting down",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "專注"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "站立於公寓門口",
+        "prop_1": "外送員手上",
+        "prop_2": "公寓門口"
+      },
+      "state_after": {
+        "char_1": "站立於公寓門口",
+        "prop_1": "公寓門口地上",
+        "prop_2": "公寓門口"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "未指定",
+      "scene_description": "公寓門口的鏡頭，紙箱包裹已放置在地上。",
+      "environment_elements": [
+        "公寓門口地面"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "外送員放置包裹後起身或停留",
+      "visual_description": "紙箱包裹靜靜地放置在公寓門口的地上，外送員完成動作。",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "站立於公寓門口",
+        "prop_1": "公寓門口地上",
+        "prop_2": "公寓門口"
+      },
+      "state_after": {
+        "char_1": "站立於公寓門口",
+        "prop_1": "公寓門口地上",
+        "prop_2": "公寓門口"
+      }
+    }
+  ]
+}

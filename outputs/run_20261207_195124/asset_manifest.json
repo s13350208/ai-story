@@ -1,0 +1,91 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_1",
+    "name": "女性",
+    "file": "ref_char_char_1.png",
+    "status": "generated",
+    "review_status": "rejected",
+    "review_note": "使用者不接受此圖片",
+    "prompt": "Create a photorealistic live-action character reference image.\n\nCharacter name: 女性\nCharacter ID: char_1\nGender: 女\nGender instruction: Gender is unspecified; do not make a strong assumption.\n\nAppearance requirements:\nThe story does not specify facial features, hairstyle, or body details. Use an ordinary, natural fictional appearance without unusual traits.\n\nExact clothing description from the story:\n黑色衣服\n\nMANDATORY CLOTHING COLOR: black. The specified clothing item must visibly show this color. Do not substitute, hide, or change this color.\n\nShow exactly one person, full body from head to toe.\nUse a neutral standing pose. Face, hairstyle, clothing shape and colors\nmust be clearly visible. Plain light gray studio background.\nSoft even photography lighting and realistic human proportions.\n\nDo not add extra people, unrelated objects, text, logos or watermark.\nDo not omit any clothing detail explicitly stated in the story.\nThis is the canonical character reference for all shots.\n\nUSER REVISION REQUEST (MUST FOLLOW):\n更怪了 還出現男生 你要馬給一個女生全身照就好 偏偏還要給他的側身照 還生成不好\nPreserve all other story requirements."
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_1",
+    "name": "餐桌",
+    "file": "ref_prop_prop_1.png",
+    "status": "generated",
+    "review_status": "rejected",
+    "review_note": "使用者不接受此圖片",
+    "prompt": "Create a photorealistic isolated object reference image.\n\nObject name: 餐桌\nDescription from the story: 餐廳內的桌子，外觀未指定\nOriginal owner: 餐廳\nCurrent holder: 無\nCurrent wearer: 無\nCurrent location: 餐廳\nCurrent status: 固定於場景中\n\nShow one complete object only. Make its shape, material, color and distinctive\ndetails easy to inspect. Plain light gray studio background.\nDo not add people, hands, text, watermark or unrelated objects.\nThis is the canonical object reference for every shot.\n\nUSER REVISION REQUEST (MUST FOLLOW):\n我看不懂你生成的東西跟我的這個劇情有什麼關聯\nPreserve all other story requirements.",
+    "is_fixed_in_scene": true
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_2",
+    "name": "椅子",
+    "file": "ref_prop_prop_2.png",
+    "status": "generated",
+    "review_status": "rejected",
+    "review_note": "使用者不接受此圖片",
+    "prompt": "Create a photorealistic isolated object reference image.\n\nObject name: 椅子\nDescription from the story: 餐廳內的座位，外觀未指定\nOriginal owner: 餐廳\nCurrent holder: 無\nCurrent wearer: 無\nCurrent location: 餐廳\nCurrent status: 固定於場景中\n\nShow one complete object only. Make its shape, material, color and distinctive\ndetails easy to inspect. Plain light gray studio background.\nDo not add people, hands, text, watermark or unrelated objects.\nThis is the canonical object reference for every shot.",
+    "is_fixed_in_scene": true
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_3",
+    "name": "餐點",
+    "file": "ref_prop_prop_3.png",
+    "status": "generated",
+    "review_status": "rejected",
+    "review_note": "使用者不接受此圖片",
+    "prompt": "Create a photorealistic isolated object reference image.\n\nObject name: 餐點\nDescription from the story: 餐廳供應的食物，外觀未指定\nOriginal owner: 餐廳\nCurrent holder: 女性\nCurrent wearer: 無\nCurrent location: 餐桌上\nCurrent status: 準備食用\n\nShow one complete object only. Make its shape, material, color and distinctive\ndetails easy to inspect. Plain light gray studio background.\nDo not add people, hands, text, watermark or unrelated objects.\nThis is the canonical object reference for every shot.",
+    "is_fixed_in_scene": false
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_001",
+    "name": "餐廳",
+    "file": "ref_scene_001.png",
+    "status": "generated",
+    "review_status": "rejected",
+    "review_note": "使用者不接受此圖片",
+    "prompt": "Create a photorealistic cinematic ENVIRONMENT reference image.\n\nORIGINAL USER STORY:\n黑色衣服的女性去餐廳吃飯\n\nSpecified location: 餐廳\n\nSCENE DESCRIPTION:\n- 一家佈局簡單的餐廳內部，擺放著餐桌與椅子。\n- 餐廳內的餐桌旁，餐點被送上桌。\n- 餐廳內的餐桌旁，穿著黑色衣服的女性正在吃飯。\n\nVISUAL CLUES FROM THE STORYBOARD:\n- 穿著黑色衣服的女性走向餐廳內的餐桌與椅子。\n- 穿著黑色衣服的女性坐在椅子上，目光注視著餐桌，餐點隨後送上。\n- 穿著黑色衣服的女性坐在餐桌前用餐，畫面呈現溫馨的用餐氛圍。\n\nFIXED ENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 餐桌\n- MUST be visible: 椅子\n- MUST be visible: 餐桌：餐廳內的桌子，外觀未指定\n- MUST be visible: 椅子：餐廳內的座位，外觀未指定\n\nLIGHTING:\nIndoor warm lighting\n\nShow the environment and the fixed environmental elements listed above.\nA fixed object such as a public trash bin MUST be clearly recognizable when listed.\nDo not show the main characters or movable hand-held props.\nDo not invent unrelated buildings, cultural architecture, scenery, landmarks,\nvehicles, shops, signs, or decorative objects.\nUse a coherent, ordinary environment suitable for the described action.\nNo text, no logos, no watermark, no collage.",
+    "shot_ids": [
+      1,
+      2,
+      3
+    ],
+    "fixed_reference_images": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_1",
+    "name": "Shot 1",
+    "file": "keyframe_shot_01.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考素材未通過審核或生成失敗：場景參考圖：餐廳、人物參考圖：女性、道具／動物參考圖：餐桌、道具／動物參考圖：椅子",
+    "shot_id": 1
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_2",
+    "name": "Shot 2",
+    "file": "keyframe_shot_02.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考素材未通過審核或生成失敗：場景參考圖：餐廳、人物參考圖：女性、道具／動物參考圖：餐桌、道具／動物參考圖：椅子、道具／動物參考圖：餐點",
+    "shot_id": 2
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_3",
+    "name": "Shot 3",
+    "file": "keyframe_shot_03.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考素材未通過審核或生成失敗：場景參考圖：餐廳、人物參考圖：女性、道具／動物參考圖：餐桌、道具／動物參考圖：椅子、道具／動物參考圖：餐點",
+    "shot_id": 3
+  }
+]

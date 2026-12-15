@@ -1,0 +1,386 @@
+========== SHOT 1 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+1
+
+Shot Sequence:
+Shot 1 of 3
+
+Duration:
+3.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+走廊
+
+Scene Description:
+通往教室的走廊
+
+Environment Elements That Must Be Visible:
+- 走廊
+
+Visual Description:
+穿著白色裙子的女生手拿包包，站在走廊上。
+
+Lighting:
+Natural daylight
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女生
+Gender: 女
+Appearance: 穿著白色裙子
+Clothing: 白色裙子
+
+
+====================================
+PROP / ANIMAL INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 包包
+Description: 女生手持的包包
+Original Owner: char_1
+Current Holder: char_1
+Current Wearer: 未指定
+Current Location: char_1手上
+Status: 正常
+Fixed In Scene: False
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+穿著白色裙子的女生手上拿著包包準備前往教室
+
+Character Expressions:
+char_1: 平靜
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Medium Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'char_1': '準備出發', 'prop_1': '在女生手上'}
+
+State After:
+{'char_1': '開始移動', 'prop_1': '在女生手上'}
+
+Continuity Requirements:
+1. Maintain consistent character identity and facial appearance.
+2. Maintain consistent clothing colors, patterns and styles.
+3. Maintain consistent prop identity, shape, color and ownership.
+4. Every explicitly named action target or receiving object must appear.
+5. Do not replace a trash bin with a bucket, pot, barrel or generic container.
+6. Preserve the specified action and scene information.
+7. Do not introduce unrelated characters, objects or events.
+8. Do not invent a distinctive location when the location is unspecified.
+9. Make the action visually clear and physically coherent.
+10. Maintain consistent animal identity, fur color, body shape and features.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Required Reference Assets:
+- ref_char_char_1.png
+- ref_scene_001.png
+- ref_prop_prop_1.png
+
+Generate one coherent cinematic shot.
+
+========== SHOT 2 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+2
+
+Shot Sequence:
+Shot 2 of 3
+
+Duration:
+4.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+走廊
+
+Scene Description:
+通往教室的走廊
+
+Environment Elements That Must Be Visible:
+- 走廊
+
+Visual Description:
+穿著白色裙子的女生手拿包包，正朝著教室方向走去。
+
+Lighting:
+Natural daylight
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女生
+Gender: 女
+Appearance: 穿著白色裙子
+Clothing: 白色裙子
+
+
+====================================
+PROP / ANIMAL INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 包包
+Description: 女生手持的包包
+Original Owner: char_1
+Current Holder: char_1
+Current Wearer: 未指定
+Current Location: char_1手上
+Status: 正常
+Fixed In Scene: False
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+穿著白色裙子的女生手上拿著包包走去教室
+
+Character Expressions:
+char_1: 專注
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Full Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Pan
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'char_1': '開始移動', 'prop_1': '在女生手上'}
+
+State After:
+{'char_1': '抵達教室門口', 'prop_1': '在女生手上'}
+
+Continuity Requirements:
+1. Maintain consistent character identity and facial appearance.
+2. Maintain consistent clothing colors, patterns and styles.
+3. Maintain consistent prop identity, shape, color and ownership.
+4. Every explicitly named action target or receiving object must appear.
+5. Do not replace a trash bin with a bucket, pot, barrel or generic container.
+6. Preserve the specified action and scene information.
+7. Do not introduce unrelated characters, objects or events.
+8. Do not invent a distinctive location when the location is unspecified.
+9. Make the action visually clear and physically coherent.
+10. Maintain consistent animal identity, fur color, body shape and features.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Required Reference Assets:
+- ref_char_char_1.png
+- ref_scene_001.png
+- ref_prop_prop_1.png
+
+Generate one coherent cinematic shot.
+
+========== SHOT 3 ==========
+Create a cinematic live-action short drama video shot.
+
+====================================
+SHOT INFORMATION
+====================================
+
+Shot ID:
+3
+
+Shot Sequence:
+Shot 3 of 3
+
+Duration:
+3.0 seconds
+
+====================================
+SCENE INFORMATION
+====================================
+
+Location:
+教室
+
+Scene Description:
+教室內部
+
+Environment Elements That Must Be Visible:
+- 教室
+
+Visual Description:
+穿著白色裙子的女生手拿包包走進教室。
+
+Lighting:
+Indoor lighting
+
+====================================
+CHARACTER INFORMATION
+====================================
+
+
+Character ID: char_1
+Name: 女生
+Gender: 女
+Appearance: 穿著白色裙子
+Clothing: 白色裙子
+
+
+====================================
+PROP / ANIMAL INFORMATION
+====================================
+
+
+Prop ID: prop_1
+Name: 包包
+Description: 女生手持的包包
+Original Owner: char_1
+Current Holder: char_1
+Current Wearer: 未指定
+Current Location: char_1手上
+Status: 正常
+Fixed In Scene: False
+
+
+Prop ID: prop_2
+Name: 教室
+Description: 上課的地點
+Original Owner: 未指定
+Current Holder: 未指定
+Current Wearer: 未指定
+Current Location: 未指定
+Status: 正常
+Fixed In Scene: True
+
+
+====================================
+ACTION DESCRIPTION
+====================================
+
+Main Action:
+穿著白色裙子的女生手上拿著包包走進教室準備上課
+
+Character Expressions:
+char_1: 期待
+
+====================================
+CAMERA INFORMATION
+====================================
+
+Shot Type:
+Wide Shot
+
+Camera Angle:
+Eye-level
+
+Camera Movement:
+Static
+
+====================================
+CONTINUITY INFORMATION
+====================================
+
+State Before:
+{'char_1': '抵達教室門口', 'prop_1': '在女生手上'}
+
+State After:
+{'char_1': '已進入教室準備上課', 'prop_1': '在女生手上'}
+
+Continuity Requirements:
+1. Maintain consistent character identity and facial appearance.
+2. Maintain consistent clothing colors, patterns and styles.
+3. Maintain consistent prop identity, shape, color and ownership.
+4. Every explicitly named action target or receiving object must appear.
+5. Do not replace a trash bin with a bucket, pot, barrel or generic container.
+6. Preserve the specified action and scene information.
+7. Do not introduce unrelated characters, objects or events.
+8. Do not invent a distinctive location when the location is unspecified.
+9. Make the action visually clear and physically coherent.
+10. Maintain consistent animal identity, fur color, body shape and features.
+
+====================================
+VIDEO TOOL
+====================================
+
+Tool Name:
+Veo_Mock
+
+Control Mode:
+reference_image
+
+Required Reference Assets:
+- ref_char_char_1.png
+- ref_prop_prop_2.png
+- ref_scene_002.png
+- ref_prop_prop_1.png
+
+Generate one coherent cinematic shot.

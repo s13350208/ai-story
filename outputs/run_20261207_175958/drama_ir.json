@@ -1,0 +1,116 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "女生",
+      "gender": "female",
+      "appearance": "未指定",
+      "current_clothing": "粉色衣服"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "垃圾",
+      "description": "未指定的垃圾",
+      "original_owner": "未指定",
+      "current_holder": "女生",
+      "current_wearer": "未指定",
+      "current_location": "女生手中",
+      "status": "準備丟棄"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "未指定",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "女生拿著垃圾準備去丟",
+      "visual_description": "女生穿著粉色衣服，手持垃圾準備出發",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "clothing": "粉色衣服",
+        "trash_holder": "女生",
+        "trash_status": "準備丟棄"
+      },
+      "state_after": {
+        "clothing": "粉色衣服",
+        "trash_holder": "女生",
+        "trash_status": "準備丟棄"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "未指定",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "女生拿著垃圾走向垃圾桶",
+      "visual_description": "女生穿著粉色衣服，手持垃圾走向垃圾桶方向",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Tracking",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "clothing": "粉色衣服",
+        "trash_holder": "女生",
+        "trash_status": "準備丟棄"
+      },
+      "state_after": {
+        "clothing": "粉色衣服",
+        "trash_holder": "女生",
+        "trash_status": "準備丟棄"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "未指定",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "女生將垃圾丟進垃圾桶",
+      "visual_description": "女生穿著粉色衣服，將手中的垃圾丟進垃圾桶",
+      "shot_type": "Medium Close-up",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "clothing": "粉色衣服",
+        "trash_holder": "女生",
+        "trash_status": "準備丟棄"
+      },
+      "state_after": {
+        "clothing": "粉色衣服",
+        "trash_holder": "無",
+        "trash_status": "已丟進垃圾桶"
+      }
+    }
+  ]
+}

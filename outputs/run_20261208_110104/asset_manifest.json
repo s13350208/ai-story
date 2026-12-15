@@ -1,0 +1,160 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_1",
+    "name": "外送員",
+    "file": "ref_char_char_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create ONE photorealistic live-action character reference.\n\nCharacter:\n外送員\n\nGender:\n未指定\n\nGender requirement:\nCreate exactly ONE person. Do not make an unsupported gender assumption.\n\nAppearance:\nUse an ordinary natural fictional appearance. Do not invent unusual distinctive features.\n\nExact clothing from the story:\n黃色制服\n\nCOMPOSITION:\n\nShow the entire person from the top of the head to both feet.\n\nFront-facing view only.\nThe person stands upright and faces directly toward the camera.\nBoth eyes and the entire face must be visible.\nBoth feet must remain inside the image.\nLeave clear empty space above the head and below the feet.\n\nDo not use side profile.\nDo not use rear view.\nDo not crop the head or feet.\nDo not generate multiple people.\n\nPlain light gray studio background.\nSoft, even lighting.\nRealistic human anatomy.\n\nThe clothing color and type must follow the original story.\nDo not replace or omit specified clothing.\n\nNo text, logo, watermark or unrelated objects.\n\nUSER REVISION HISTORY:\n1. 衣服是黃色褲子是黑色 要帶安全帽\n2. 不要黃色帽子要安全帽 然後衣服是黃色 褲子是黑色\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n7. The first reference image (Image 0) is the PREVIOUS VERSION\n   of this exact asset.\n   Treat Image 0 as the base image to be edited.\n   Modify only the parts the user asked to change.\n   Preserve everything else from Image 0\n   (identity, clothing, pose, composition, environment).\n",
+    "review_context": "",
+    "revision_history": [
+      "衣服是黃色褲子是黑色 要帶安全帽",
+      "不要黃色帽子要安全帽 然後衣服是黃色 褲子是黑色"
+    ],
+    "edit_history": [
+      {
+        "regeneration": 1,
+        "feedback": "衣服是黃色褲子是黑色 要帶安全帽",
+        "edit_reference_file": "_edit_ref_ref_char_char_1_v01.png"
+      },
+      {
+        "regeneration": 2,
+        "feedback": "不要黃色帽子要安全帽 然後衣服是黃色 褲子是黑色",
+        "edit_reference_file": "_edit_ref_ref_char_char_1_v02.png"
+      }
+    ],
+    "regeneration_count": 2
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_1",
+    "name": "紙箱包裹",
+    "file": "ref_prop_prop_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic isolated prop reference image.\n\nObject:\n紙箱包裹\n\nDescription:\n一個紙箱包裹，外觀未指定\n\nShow one complete object only.\nUse a simple neutral background.\nMake the object's shape, color, material and details\nclearly visible.\n\nDo not add people, hands or unrelated objects.\nNo text, logo or watermark.\n\nUSER REVISION HISTORY:\n1. 我要紙箱\n2. 是那種包裹，紙做的箱子\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n7. The first reference image (Image 0) is the PREVIOUS VERSION\n   of this exact asset.\n   Treat Image 0 as the base image to be edited.\n   Modify only the parts the user asked to change.\n   Preserve everything else from Image 0\n   (identity, clothing, pose, composition, environment).\n",
+    "review_context": "",
+    "revision_history": [
+      "我要紙箱",
+      "是那種包裹，紙做的箱子"
+    ],
+    "edit_history": [
+      {
+        "regeneration": 1,
+        "feedback": "我要紙箱",
+        "edit_reference_file": "_edit_ref_ref_prop_prop_1_v01.png"
+      },
+      {
+        "regeneration": 2,
+        "feedback": "是那種包裹，紙做的箱子",
+        "edit_reference_file": "_edit_ref_ref_prop_prop_1_v02.png"
+      }
+    ],
+    "regeneration_count": 2
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_001",
+    "name": "未指定",
+    "file": "ref_scene_001.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic cinematic EMPTY ENVIRONMENT reference.\n\nORIGINAL USER STORY:\n穿著黃色制服的外送員把一個紙箱包裹放在公寓門口的地上\n\n\nThe precise location is unspecified.\nUse a neutral environment that only supports the story action.\nDo not invent a famous place, historic street, temple,\nmountain village or unrelated architecture.\n\n\nSCENE DESCRIPTION:\n- 公寓門口的中性環境，地面為平地，設有公寓門口。\n- 公寓門口的近景環境，著重於外送員與地面之間的動作。\n- 公寓門口的鏡頭，紙箱包裹已放置在地上。\n\nENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 公寓門口地面\n- MUST be visible: 公寓門口地面：公寓門口前方的平坦地面，外觀未指定\n\nLIGHTING:\nNatural daylight\n\nShow the actual environment needed for the story.\nStatic environmental objects must be visible.\n\nCRITICAL RULES:\n\n- This image is an EMPTY ENVIRONMENT reference.\n- Do NOT show any person, human figure, or human silhouette.\n- Do NOT show any animal.\n- Do NOT show any handheld prop.\n- Only show the static environment and fixed scenery objects.\n- Do not invent unrelated scenery, buildings or landmarks.\n- No text, logo or watermark.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_ids": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_1",
+    "name": "Shot 1",
+    "file": "keyframe_shot_01.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n穿著黃色制服的外送員把一個紙箱包裹放在公寓門口的地上\n\nSHOT:\nShot 1 of 3\n\nLOCATION:\n未指定\n\nSCENE DESCRIPTION:\n公寓門口的中性環境，地面為平地，設有公寓門口。\n\nENVIRONMENT ELEMENTS:\n- 公寓門口地面\n\nACTION THAT MUST BE SHOWN:\n外送員拿著紙箱包裹走向公寓門口\n\nVISUAL DESCRIPTION:\n穿著黃色制服的外送員手持紙箱包裹，走向公寓門口。\n\nCHARACTERS:\n- 外送員; gender=未指定; appearance=未指定; clothing=黃色制服\n\nPROPS AND ANIMALS:\n- 紙箱包裹; description=一個紙箱包裹，外觀未指定; location=外送員手上; holder=char_1; status=未拆封\n- 公寓門口地面; description=公寓門口前方的平坦地面，外觀未指定; location=公寓門口; holder=未指定; status=乾淨\n\nCAMERA:\nMedium Shot\nEye-level\nPanning\n\nLIGHTING:\nNatural daylight\n\nSTATE BEFORE:\n{\n  \"char_1\": \"站立\",\n  \"prop_1\": \"外送員手上\",\n  \"prop_2\": \"公寓門口\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"站立於公寓門口\",\n  \"prop_1\": \"外送員手上\",\n  \"prop_2\": \"公寓門口\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 外送員\n- Image 1: scene: 未指定\n- Image 2: prop_or_animal: 紙箱包裹\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nSTYLE:\nHigh-end commercial photography, 8k resolution, extremely detailed.\nBright and clean natural daylight, soft and perfect skin texture.\nVibrant but natural colors, crisp focus, cinematic depth of field.\nLooks like a frame from a high-budget Korean drama.\n\nDYNAMIC RULES:\n- This is a dynamic action shot, not a posed portrait.\n- The characters and animals must be actively performing the action.\n- Do NOT have characters looking directly at the camera.\n- Capture natural mid-action movement.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.",
+    "review_context": "原始劇情：穿著黃色制服的外送員把一個紙箱包裹放在公寓門口的地上\n鏡頭位置：Shot 1 / 3\n本鏡頭場景：未指定\n本鏡頭要呈現的動作：外送員拿著紙箱包裹走向公寓門口\n畫面描述：穿著黃色制服的外送員手持紙箱包裹，走向公寓門口。\n景別：Medium Shot\n拍攝時間：3.0 秒\n環境元素：公寓門口地面",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_id": 1,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_2",
+    "name": "Shot 2",
+    "file": "keyframe_shot_02.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n穿著黃色制服的外送員把一個紙箱包裹放在公寓門口的地上\n\nSHOT:\nShot 2 of 3\n\nLOCATION:\n未指定\n\nSCENE DESCRIPTION:\n公寓門口的近景環境，著重於外送員與地面之間的動作。\n\nENVIRONMENT ELEMENTS:\n- 公寓門口地面\n\nACTION THAT MUST BE SHOWN:\n外送員把紙箱包裹放在公寓門口的地上\n\nVISUAL DESCRIPTION:\n穿著黃色制服的外送員彎腰將手上的紙箱包裹放置在公寓門口的地上。\n\nCHARACTERS:\n- 外送員; gender=未指定; appearance=未指定; clothing=黃色制服\n\nPROPS AND ANIMALS:\n- 紙箱包裹; description=一個紙箱包裹，外觀未指定; location=外送員手上; holder=char_1; status=未拆封\n- 公寓門口地面; description=公寓門口前方的平坦地面，外觀未指定; location=公寓門口; holder=未指定; status=乾淨\n\nCAMERA:\nClose-up\nHigh Angle\nTilting down\n\nLIGHTING:\nNatural daylight\n\nSTATE BEFORE:\n{\n  \"char_1\": \"站立於公寓門口\",\n  \"prop_1\": \"外送員手上\",\n  \"prop_2\": \"公寓門口\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"站立於公寓門口\",\n  \"prop_1\": \"公寓門口地上\",\n  \"prop_2\": \"公寓門口\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 外送員\n- Image 1: scene: 未指定\n- Image 2: prop_or_animal: 紙箱包裹\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nSTYLE:\nHigh-end commercial photography, 8k resolution, extremely detailed.\nBright and clean natural daylight, soft and perfect skin texture.\nVibrant but natural colors, crisp focus, cinematic depth of field.\nLooks like a frame from a high-budget Korean drama.\n\nDYNAMIC RULES:\n- This is a dynamic action shot, not a posed portrait.\n- The characters and animals must be actively performing the action.\n- Do NOT have characters looking directly at the camera.\n- Capture natural mid-action movement.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.\n\nUSER REVISION HISTORY:\n1. 這個人物原本沒有眼鏡 為甚麼多出一副眼鏡\n2. 這個比例有問題 而且人參參考圖這個人沒有帶眼鏡\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n7. The first reference image (Image 0) is the PREVIOUS VERSION\n   of this exact asset.\n   Treat Image 0 as the base image to be edited.\n   Modify only the parts the user asked to change.\n   Preserve everything else from Image 0\n   (identity, clothing, pose, composition, environment).\n",
+    "review_context": "原始劇情：穿著黃色制服的外送員把一個紙箱包裹放在公寓門口的地上\n鏡頭位置：Shot 2 / 3\n本鏡頭場景：未指定\n本鏡頭要呈現的動作：外送員把紙箱包裹放在公寓門口的地上\n畫面描述：穿著黃色制服的外送員彎腰將手上的紙箱包裹放置在公寓門口的地上。\n景別：Close-up\n拍攝時間：3.0 秒\n環境元素：公寓門口地面",
+    "revision_history": [
+      "這個人物原本沒有眼鏡 為甚麼多出一副眼鏡",
+      "這個比例有問題 而且人參參考圖這個人沒有帶眼鏡"
+    ],
+    "edit_history": [
+      {
+        "regeneration": 1,
+        "feedback": "這個人物原本沒有眼鏡 為甚麼多出一副眼鏡",
+        "edit_reference_file": "_edit_ref_keyframe_shot_02_v01.png"
+      },
+      {
+        "regeneration": 2,
+        "feedback": "這個比例有問題 而且人參參考圖這個人沒有帶眼鏡",
+        "edit_reference_file": "_edit_ref_keyframe_shot_02_v02.png"
+      }
+    ],
+    "regeneration_count": 2,
+    "shot_id": 2,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_3",
+    "name": "Shot 3",
+    "file": "keyframe_shot_03.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": false,
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n穿著黃色制服的外送員把一個紙箱包裹放在公寓門口的地上\n\nSHOT:\nShot 3 of 3\n\nLOCATION:\n未指定\n\nSCENE DESCRIPTION:\n公寓門口的鏡頭，紙箱包裹已放置在地上。\n\nENVIRONMENT ELEMENTS:\n- 公寓門口地面\n\nACTION THAT MUST BE SHOWN:\n外送員放置包裹後起身或停留\n\nVISUAL DESCRIPTION:\n紙箱包裹靜靜地放置在公寓門口的地上，外送員完成動作。\n\nCHARACTERS:\n- 外送員; gender=未指定; appearance=未指定; clothing=黃色制服\n\nPROPS AND ANIMALS:\n- 紙箱包裹; description=一個紙箱包裹，外觀未指定; location=外送員手上; holder=char_1; status=未拆封\n- 公寓門口地面; description=公寓門口前方的平坦地面，外觀未指定; location=公寓門口; holder=未指定; status=乾淨\n\nCAMERA:\nWide Shot\nEye-level\nStatic\n\nLIGHTING:\nNatural daylight\n\nSTATE BEFORE:\n{\n  \"char_1\": \"站立於公寓門口\",\n  \"prop_1\": \"公寓門口地上\",\n  \"prop_2\": \"公寓門口\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"站立於公寓門口\",\n  \"prop_1\": \"公寓門口地上\",\n  \"prop_2\": \"公寓門口\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 外送員\n- Image 1: scene: 未指定\n- Image 2: prop_or_animal: 紙箱包裹\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nSTYLE:\nHigh-end commercial photography, 8k resolution, extremely detailed.\nBright and clean natural daylight, soft and perfect skin texture.\nVibrant but natural colors, crisp focus, cinematic depth of field.\nLooks like a frame from a high-budget Korean drama.\n\nDYNAMIC RULES:\n- This is a dynamic action shot, not a posed portrait.\n- The characters and animals must be actively performing the action.\n- Do NOT have characters looking directly at the camera.\n- Capture natural mid-action movement.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.",
+    "review_context": "原始劇情：穿著黃色制服的外送員把一個紙箱包裹放在公寓門口的地上\n鏡頭位置：Shot 3 / 3\n本鏡頭場景：未指定\n本鏡頭要呈現的動作：外送員放置包裹後起身或停留\n畫面描述：紙箱包裹靜靜地放置在公寓門口的地上，外送員完成動作。\n景別：Wide Shot\n拍攝時間：3.0 秒\n環境元素：公寓門口地面",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_id": 3,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png"
+    ],
+    "reference_images_text_only": []
+  }
+]

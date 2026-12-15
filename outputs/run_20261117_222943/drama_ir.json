@@ -1,0 +1,92 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "女主",
+      "appearance": "未指定",
+      "current_clothing": "白色衣服和黑色褲子"
+    }
+  },
+  "props": {},
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "街道",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [],
+      "action": "女主開始走進逛街的街道",
+      "visual_description": "女主穿著白色衣服和黑色褲子，出現在街道上準備逛街",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Tracking",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "未指定",
+      "state_before": {
+        "clothing": "白色衣服和黑色褲子",
+        "location": "街道入口"
+      },
+      "state_after": {
+        "clothing": "白色衣服和黑色褲子",
+        "location": "街道中段"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "街道",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [],
+      "action": "女主在街道上漫步逛街",
+      "visual_description": "女主穿著白色衣服和黑色褲子，在街道上逛街並觀看四周",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "未指定",
+      "state_before": {
+        "clothing": "白色衣服和黑色褲子",
+        "location": "街道中段"
+      },
+      "state_after": {
+        "clothing": "白色衣服和黑色褲子",
+        "location": "街道前方"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "街道",
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [],
+      "action": "女主結束逛街並停下腳步",
+      "visual_description": "女主穿著白色衣服和黑色褲子，在街道的另一端停下",
+      "shot_type": "Close-up",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定"
+      },
+      "lighting": "未指定",
+      "state_before": {
+        "clothing": "白色衣服和黑色褲子",
+        "location": "街道前方"
+      },
+      "state_after": {
+        "clothing": "白色衣服和黑色褲子",
+        "location": "街道終點"
+      }
+    }
+  ]
+}

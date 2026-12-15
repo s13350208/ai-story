@@ -1,0 +1,121 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "女生",
+      "appearance": "未指定",
+      "current_clothing": "未指定"
+    },
+    "char_2": {
+      "character_id": "char_2",
+      "name": "男生",
+      "appearance": "未指定",
+      "current_clothing": "未指定"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "麥克風",
+      "description": "唱歌用的麥克風",
+      "original_owner": "未指定",
+      "current_holder": "女生",
+      "current_wearer": "未指定",
+      "current_location": "未指定",
+      "status": "使用中"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "未指定",
+      "character_ids": [
+        "char_1",
+        "char_2"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "女生拿著麥克風準備唱歌，男生在旁陪伴",
+      "visual_description": "Medium shot of the girl holding a microphone, with the boy standing next to her, ready to sing.",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定",
+        "char_2": "未指定"
+      },
+      "lighting": "未指定",
+      "state_before": {
+        "microphone_holder": "未指定",
+        "singing_status": "未開始"
+      },
+      "state_after": {
+        "microphone_holder": "女生",
+        "singing_status": "開始唱歌"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "未指定",
+      "character_ids": [
+        "char_1",
+        "char_2"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "女生和男生一起合唱",
+      "visual_description": "Wide shot showing both the girl and the boy singing together in the room.",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定",
+        "char_2": "未指定"
+      },
+      "lighting": "未指定",
+      "state_before": {
+        "microphone_holder": "女生",
+        "singing_status": "開始唱歌"
+      },
+      "state_after": {
+        "microphone_holder": "女生",
+        "singing_status": "合唱中"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "未指定",
+      "character_ids": [
+        "char_1",
+        "char_2"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "一曲結束，兩人完成唱歌",
+      "visual_description": "Close-up of the girl and the boy finishing the song and smiling.",
+      "shot_type": "Close-up",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "未指定",
+        "char_2": "未指定"
+      },
+      "lighting": "未指定",
+      "state_before": {
+        "microphone_holder": "女生",
+        "singing_status": "合唱中"
+      },
+      "state_after": {
+        "microphone_holder": "女生",
+        "singing_status": "唱歌結束"
+      }
+    }
+  ]
+}

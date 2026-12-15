@@ -1,0 +1,146 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "短髮女生",
+      "gender": "女",
+      "appearance": "短髮",
+      "current_clothing": "紅衣服黑褲子"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "香蕉",
+      "description": "外觀未指定的香蕉",
+      "original_owner": "短髮女生",
+      "current_holder": "短髮女生",
+      "current_wearer": "未指定",
+      "current_location": "短髮女生手上",
+      "status": "完整",
+      "is_fixed_in_scene": false
+    },
+    "prop_2": {
+      "prop_id": "prop_2",
+      "name": "辦公室大門",
+      "description": "辦公室的進出門，固定在場景中",
+      "original_owner": "未指定",
+      "current_holder": "未指定",
+      "current_wearer": "未指定",
+      "current_location": "辦公室入口",
+      "status": "關閉或開啟",
+      "is_fixed_in_scene": true
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "辦公室門外",
+      "scene_description": "辦公室入口外的走廊通道，環境中性",
+      "environment_elements": [
+        "辦公室大門",
+        "牆壁"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "身穿紅衣服黑褲子的短髮女生手拿香蕉，站在辦公室門外準備進入",
+      "visual_description": "身穿紅衣服黑褲子的短髮女生站在辦公室門外，手裡拿著一根香蕉",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Natural indoor lighting",
+      "state_before": {
+        "char_1": "在辦公室門外",
+        "prop_1": "在短髮女生手上",
+        "prop_2": "關閉"
+      },
+      "state_after": {
+        "char_1": "在辦公室門外準備走進去",
+        "prop_1": "在短髮女生手上",
+        "prop_2": "開啟"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "辦公室入口",
+      "scene_description": "辦公室內部與入口交界處，空間中性",
+      "environment_elements": [
+        "辦公室大門",
+        "辦公室地板"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "身穿紅衣服黑褲子的短髮女生手拿香蕉，邁開步伐走進辦公室",
+      "visual_description": "身穿紅衣服黑褲子的短髮女生拿著香蕉，正跨過門檻走進辦公室",
+      "shot_type": "Full Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Pan",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Bright indoor lighting",
+      "state_before": {
+        "char_1": "在辦公室門外準備走進去",
+        "prop_1": "在短髮女生手上",
+        "prop_2": "開啟"
+      },
+      "state_after": {
+        "char_1": "正在走進辦公室內部",
+        "prop_1": "在短髮女生手上",
+        "prop_2": "開啟"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "辦公室",
+      "scene_description": "辦公室內部空間，環境中性",
+      "environment_elements": [
+        "辦公室地板",
+        "辦公桌椅"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "身穿紅衣服黑褲子的短髮女生手拿香蕉，完成走進辦公室的動作",
+      "visual_description": "身穿紅衣服黑褲子的短髮女生拿著香蕉，已經走進辦公室內部停下腳步",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Bright indoor lighting",
+      "state_before": {
+        "char_1": "正在走進辦公室內部",
+        "prop_1": "在短髮女生手上",
+        "prop_2": "開啟"
+      },
+      "state_after": {
+        "char_1": "已進入辦公室內部",
+        "prop_1": "在短髮女生手上",
+        "prop_2": "開啟"
+      }
+    }
+  ]
+}

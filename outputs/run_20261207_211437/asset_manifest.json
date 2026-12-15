@@ -1,0 +1,128 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_1",
+    "name": "男生",
+    "file": "ref_char_char_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create ONE photorealistic live-action character reference.\n\nCharacter:\n男生\n\nGender:\n男\n\nGender requirement:\nCreate exactly ONE adult man. He must clearly appear male. Do not create a woman.\n\nAppearance:\nUse an ordinary natural fictional appearance. Do not invent unusual distinctive features.\n\nExact clothing from the story:\nThe story does not specify clothing. Use simple neutral everyday clothing.\n\nCOMPOSITION:\n\nShow the entire person from the top of the head to both feet.\n\nFront-facing view only.\nThe person stands upright and faces directly toward the camera.\nBoth eyes and the entire face must be visible.\nBoth feet must remain inside the image.\nLeave clear empty space above the head and below the feet.\n\nDo not use side profile.\nDo not use rear view.\nDo not crop the head or feet.\nDo not generate multiple people.\n\nPlain light gray studio background.\nSoft, even lighting.\nRealistic human anatomy.\n\nThe clothing color and type must follow the original story.\nDo not replace or omit specified clothing.\n\nNo text, logo, watermark or unrelated objects.\n\nUSER REVISION HISTORY:\n1. 是穿著紅色外套的男性\n\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n",
+    "review_context": "",
+    "revision_history": [
+      "是穿著紅色外套的男性"
+    ],
+    "regeneration_count": 1
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_1",
+    "name": "小狗",
+    "file": "ref_prop_prop_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create one photorealistic animal reference image.\n\nAnimal:\n小狗\n\nDescription:\n未指定外觀的小狗\n\nShow exactly ONE complete animal.\nThe entire head, body and all four legs must be visible.\nUse a natural standing pose.\nShow the face and distinctive features clearly.\n\nDo not include another animal.\nDo not include unrelated people.\nPlain neutral background.\nNo text, logo or watermark.",
+    "review_context": "",
+    "revision_history": [],
+    "regeneration_count": 0
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_2",
+    "name": "牽繩",
+    "file": "ref_prop_prop_2.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create one photorealistic animal reference image.\n\nAnimal:\n牽繩\n\nDescription:\n連接男生與小狗的牽繩，外觀未指定\n\nShow exactly ONE complete animal.\nThe entire head, body and all four legs must be visible.\nUse a natural standing pose.\nShow the face and distinctive features clearly.\n\nDo not include another animal.\nDo not include unrelated people.\nPlain neutral background.\nNo text, logo or watermark.\n\nUSER REVISION HISTORY:\n1. 前一張狗狗跟這張狗狗不一致我要能連貫的\n\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n",
+    "review_context": "",
+    "revision_history": [
+      "前一張狗狗跟這張狗狗不一致我要能連貫的"
+    ],
+    "regeneration_count": 1
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_001",
+    "name": "未指定",
+    "file": "ref_scene_001.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create one photorealistic cinematic environment reference.\n\nORIGINAL USER STORY:\n穿著紅色外套的男生牽著他的小狗一起去散步\n\n\nThe precise location is unspecified.\nUse a neutral environment that only supports the story action.\nDo not invent a famous place, historic street, temple,\nmountain village or unrelated architecture.\n\n\nSCENE DESCRIPTION:\n- 穿著紅色外套的男生準備帶小狗出門散步的初始場景\n- 穿著紅色外套的男生牽著小狗在路上散步的中段過程\n- 穿著紅色外套的男生完成散步過程的結尾畫面\n\nENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 地面\n- MUST be visible: 道路\n\nVISUAL CLUES:\n- 穿著紅色外套的男生站在畫面中，身旁站著他的小狗，手中拿著牽繩準備出發。\n- 穿著紅色外套的男生手握牽繩，牽著小狗向前行走，畫面呈現散步的動態過程。\n- 穿著紅色外套的男生與小狗結束散步並肩而立，畫面定格。\n\nLIGHTING:\nNatural daylight\n\nShow the actual environment needed for the story.\nStatic environmental objects must be visible.\n\nDo not show the main character.\nDo not show movable hand-held props.\nDo not invent unrelated scenery, buildings or landmarks.\nNo text, logo or watermark.",
+    "review_context": "",
+    "revision_history": [],
+    "regeneration_count": 0,
+    "shot_ids": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_1",
+    "name": "Shot 1",
+    "file": "keyframe_shot_01.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n穿著紅色外套的男生牽著他的小狗一起去散步\n\nSHOT:\nShot 1 of 3\n\nLOCATION:\n未指定\n\nSCENE DESCRIPTION:\n穿著紅色外套的男生準備帶小狗出門散步的初始場景\n\nENVIRONMENT ELEMENTS:\n- 地面\n\nACTION THAT MUST BE SHOWN:\n穿著紅色外套的男生準備牽著他的小狗出發散步\n\nVISUAL DESCRIPTION:\n穿著紅色外套的男生站在畫面中，身旁站著他的小狗，手中拿著牽繩準備出發。\n\nCHARACTERS:\n- 男生; gender=男; appearance=未指定; clothing=未指定\n\nPROPS AND ANIMALS:\n- 小狗; description=未指定外觀的小狗; location=未指定; holder=char_1; status=伴隨散步中\n- 牽繩; description=連接男生與小狗的牽繩，外觀未指定; location=未指定; holder=char_1; status=使用中\n\nCAMERA:\nMedium Shot\nEye-level\nStatic\n\nLIGHTING:\nNatural daylight\n\nSTATE BEFORE:\n{\n  \"char_1\": \"準備散步\",\n  \"prop_1\": \"準備出發\",\n  \"prop_2\": \"準備使用\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"開始散步\",\n  \"prop_1\": \"同行中\",\n  \"prop_2\": \"使用中\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 男生\n- Image 1: scene: 未指定\n- Image 2: prop_or_animal: 小狗\n- Image 3: prop_or_animal: 牽繩\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.",
+    "review_context": "原始劇情：穿著紅色外套的男生牽著他的小狗一起去散步\n鏡頭位置：Shot 1 / 3\n本鏡頭場景：未指定\n本鏡頭要呈現的動作：穿著紅色外套的男生準備牽著他的小狗出發散步\n畫面描述：穿著紅色外套的男生站在畫面中，身旁站著他的小狗，手中拿著牽繩準備出發。\n景別：Medium Shot\n拍攝時間：4.0 秒\n環境元素：地面",
+    "revision_history": [],
+    "regeneration_count": 0,
+    "shot_id": 1,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png",
+      "ref_prop_prop_2.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_2",
+    "name": "Shot 2",
+    "file": "keyframe_shot_02.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n穿著紅色外套的男生牽著他的小狗一起去散步\n\nSHOT:\nShot 2 of 3\n\nLOCATION:\n未指定\n\nSCENE DESCRIPTION:\n穿著紅色外套的男生牽著小狗在路上散步的中段過程\n\nENVIRONMENT ELEMENTS:\n- 道路\n\nACTION THAT MUST BE SHOWN:\n穿著紅色外套的男生牽著他的小狗一起往前散步\n\nVISUAL DESCRIPTION:\n穿著紅色外套的男生手握牽繩，牽著小狗向前行走，畫面呈現散步的動態過程。\n\nCHARACTERS:\n- 男生; gender=男; appearance=未指定; clothing=未指定\n\nPROPS AND ANIMALS:\n- 小狗; description=未指定外觀的小狗; location=未指定; holder=char_1; status=伴隨散步中\n- 牽繩; description=連接男生與小狗的牽繩，外觀未指定; location=未指定; holder=char_1; status=使用中\n\nCAMERA:\nFull Shot\nEye-level\nTracking\n\nLIGHTING:\nNatural daylight\n\nSTATE BEFORE:\n{\n  \"char_1\": \"開始散步\",\n  \"prop_1\": \"同行中\",\n  \"prop_2\": \"使用中\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"持續散步\",\n  \"prop_1\": \"持續同行\",\n  \"prop_2\": \"持續使用\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 男生\n- Image 1: scene: 未指定\n- Image 2: prop_or_animal: 小狗\n- Image 3: prop_or_animal: 牽繩\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.",
+    "review_context": "原始劇情：穿著紅色外套的男生牽著他的小狗一起去散步\n鏡頭位置：Shot 2 / 3\n本鏡頭場景：未指定\n本鏡頭要呈現的動作：穿著紅色外套的男生牽著他的小狗一起往前散步\n畫面描述：穿著紅色外套的男生手握牽繩，牽著小狗向前行走，畫面呈現散步的動態過程。\n景別：Full Shot\n拍攝時間：5.0 秒\n環境元素：道路",
+    "revision_history": [],
+    "regeneration_count": 0,
+    "shot_id": 2,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png",
+      "ref_prop_prop_2.png"
+    ],
+    "reference_images_text_only": []
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_3",
+    "name": "Shot 3",
+    "file": "keyframe_shot_03.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "prompt": "Create ONE photorealistic live-action cinematic storyboard keyframe.\n\nThis must be one exact moment from the original story.\nDo not create a poster, collage, contact sheet or split screen.\n\nORIGINAL USER STORY:\n穿著紅色外套的男生牽著他的小狗一起去散步\n\nSHOT:\nShot 3 of 3\n\nLOCATION:\n未指定\n\nSCENE DESCRIPTION:\n穿著紅色外套的男生完成散步過程的結尾畫面\n\nENVIRONMENT ELEMENTS:\n- 道路\n\nACTION THAT MUST BE SHOWN:\n穿著紅色外套的男生牽著他的小狗結束散步行程\n\nVISUAL DESCRIPTION:\n穿著紅色外套的男生與小狗結束散步並肩而立，畫面定格。\n\nCHARACTERS:\n- 男生; gender=男; appearance=未指定; clothing=未指定\n\nPROPS AND ANIMALS:\n- 小狗; description=未指定外觀的小狗; location=未指定; holder=char_1; status=伴隨散步中\n- 牽繩; description=連接男生與小狗的牽繩，外觀未指定; location=未指定; holder=char_1; status=使用中\n\nCAMERA:\nMedium Shot\nEye-level\nStatic\n\nLIGHTING:\nNatural daylight\n\nSTATE BEFORE:\n{\n  \"char_1\": \"持續散步\",\n  \"prop_1\": \"持續同行\",\n  \"prop_2\": \"持續使用\"\n}\n\nSTATE AFTER:\n{\n  \"char_1\": \"完成散步\",\n  \"prop_1\": \"散步完成\",\n  \"prop_2\": \"使用完成\"\n}\n\nREFERENCE IMAGE MAPPING:\n- Image 0: character: 男生\n- Image 1: scene: 未指定\n- Image 2: prop_or_animal: 小狗\n- Image 3: prop_or_animal: 牽繩\n\nREFERENCE IMAGE RULES:\n\n- Character reference images define the person's identity,\n  face, hairstyle, body and clothing.\n- Scene reference images define the environment.\n- Prop reference images define the object's appearance.\n- Preserve the same character and clothing.\n- Preserve the same object identity.\n- Do not replace one object with an unrelated object.\n\nENTITIES DESCRIBED BY TEXT ONLY:\nNone.\n\nShow the exact action in a visually understandable way.\nInclude every required character and important object.\nDo not add unrelated people, objects or events.\nNo text, logo or watermark.\n\nUSER REVISION HISTORY:\n1. 多一條牽繩不知道哪裡出現的 就一條就好了\n\n\nIMPORTANT REVISION RULES:\n\n1. Follow all user revision requirements.\n2. Preserve every earlier requirement that does not conflict.\n3. If two revision instructions conflict,\n   follow the most recent instruction.\n4. Preserve the original story and character identity.\n5. Do not introduce unrelated people or objects.\n6. Correct the specific visual problems described by the user.\n",
+    "review_context": "原始劇情：穿著紅色外套的男生牽著他的小狗一起去散步\n鏡頭位置：Shot 3 / 3\n本鏡頭場景：未指定\n本鏡頭要呈現的動作：穿著紅色外套的男生牽著他的小狗結束散步行程\n畫面描述：穿著紅色外套的男生與小狗結束散步並肩而立，畫面定格。\n景別：Medium Shot\n拍攝時間：4.0 秒\n環境元素：道路",
+    "revision_history": [
+      "多一條牽繩不知道哪裡出現的 就一條就好了"
+    ],
+    "regeneration_count": 1,
+    "shot_id": 3,
+    "reference_images_used": [
+      "ref_char_char_1.png",
+      "ref_scene_001.png",
+      "ref_prop_prop_1.png",
+      "ref_prop_prop_2.png"
+    ],
+    "reference_images_text_only": []
+  }
+]

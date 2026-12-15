@@ -1,0 +1,135 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "女生",
+      "gender": "女",
+      "appearance": "穿著白色裙子",
+      "current_clothing": "白色裙子"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "包包",
+      "description": "女生手持的包包",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
+      "current_wearer": "未指定",
+      "current_location": "char_1手上",
+      "status": "正常",
+      "is_fixed_in_scene": false
+    },
+    "prop_2": {
+      "prop_id": "prop_2",
+      "name": "教室",
+      "description": "上課的地點",
+      "original_owner": "未指定",
+      "current_holder": "未指定",
+      "current_wearer": "未指定",
+      "current_location": "未指定",
+      "status": "正常",
+      "is_fixed_in_scene": true
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "走廊",
+      "scene_description": "通往教室的走廊",
+      "environment_elements": [
+        "走廊"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿著白色裙子的女生手上拿著包包準備前往教室",
+      "visual_description": "穿著白色裙子的女生手拿包包，站在走廊上。",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "準備出發",
+        "prop_1": "在女生手上"
+      },
+      "state_after": {
+        "char_1": "開始移動",
+        "prop_1": "在女生手上"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "走廊",
+      "scene_description": "通往教室的走廊",
+      "environment_elements": [
+        "走廊"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1"
+      ],
+      "action": "穿著白色裙子的女生手上拿著包包走去教室",
+      "visual_description": "穿著白色裙子的女生手拿包包，正朝著教室方向走去。",
+      "shot_type": "Full Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Pan",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "專注"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "開始移動",
+        "prop_1": "在女生手上"
+      },
+      "state_after": {
+        "char_1": "抵達教室門口",
+        "prop_1": "在女生手上"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "教室",
+      "scene_description": "教室內部",
+      "environment_elements": [
+        "教室"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿著白色裙子的女生手上拿著包包走進教室準備上課",
+      "visual_description": "穿著白色裙子的女生手拿包包走進教室。",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 3.0,
+      "expressions": {
+        "char_1": "期待"
+      },
+      "lighting": "Indoor lighting",
+      "state_before": {
+        "char_1": "抵達教室門口",
+        "prop_1": "在女生手上"
+      },
+      "state_after": {
+        "char_1": "已進入教室準備上課",
+        "prop_1": "在女生手上"
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "asset_type": "character",
+    "asset_id": "char_1",
+    "name": "穿黑色衣服的男生",
+    "file": "ref_char_char_1.png",
+    "status": "generated",
+    "review_status": "rejected",
+    "review_note": "使用者拒絕圖片",
+    "canonical_reference": false,
+    "prompt": "Create ONE photorealistic live-action character reference.\n\nCharacter:\n穿黑色衣服的男生\n\nGender:\n男\n\nGender requirement:\nCreate exactly ONE adult man. He must clearly appear male. Do not create a woman.\n\nAppearance:\n外貌未指定\n\nExact clothing from the story:\n黑色衣服\n\nCOMPOSITION:\n\nShow the entire person from the top of the head to both feet.\n\nFront-facing view only.\nThe person stands upright and faces directly toward the camera.\nBoth eyes and the entire face must be visible.\nBoth feet must remain inside the image.\nLeave clear empty space above the head and below the feet.\n\nDo not use side profile.\nDo not use rear view.\nDo not crop the head or feet.\nDo not generate multiple people.\n\nPlain light gray studio background.\nSoft, even lighting.\nRealistic human anatomy.\n\nThe clothing color and type must follow the original story.\nDo not replace or omit specified clothing.\n\nNo text, logo, watermark or unrelated objects.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0
+  },
+  {
+    "asset_type": "prop",
+    "asset_id": "prop_1",
+    "name": "白色小狗",
+    "file": "ref_prop_prop_1.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic animal reference image.\n\nAnimal:\n白色小狗\n\nDescription:\n白色小狗\n\nShow exactly ONE complete animal.\nThe entire head, body and all four legs must be visible.\nUse a natural standing pose.\nShow the face and distinctive features clearly.\n\nDo not include another animal.\nDo not include unrelated people.\nPlain neutral background.\nNo text, logo or watermark.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0
+  },
+  {
+    "asset_type": "scene",
+    "asset_id": "scene_001",
+    "name": "公園",
+    "file": "ref_scene_001.png",
+    "status": "generated",
+    "review_status": "approved",
+    "review_note": "使用者確認通過",
+    "canonical_reference": true,
+    "prompt": "Create one photorealistic cinematic environment reference.\n\nORIGINAL USER STORY:\n穿黑色衣服的男生與白色小狗在公園結束散步\n\nRequired location: 公園\n\nSCENE DESCRIPTION:\n- 公園戶外環境\n\nENVIRONMENT ELEMENTS THAT MUST BE VISIBLE:\n- MUST be visible: 公園\n\nVISUAL CLUES:\n- 穿黑色衣服的男生與白色小狗在公園中\n- 中景呈現穿黑色衣服的男生與白色小狗在公園停留\n- 特寫穿黑色衣服的男生與白色小狗結束散步的時刻\n\nLIGHTING:\nNatural daylight\n\nShow the actual environment needed for the story.\nStatic environmental objects must be visible.\n\nDo not show the main character.\nDo not show movable hand-held props.\nDo not invent unrelated scenery, buildings or landmarks.\nNo text, logo or watermark.",
+    "review_context": "",
+    "revision_history": [],
+    "edit_history": [],
+    "regeneration_count": 0,
+    "shot_ids": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_1",
+    "name": "Shot 1",
+    "file": "keyframe_shot_01.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考圖片未通過審核或生成失敗：人物：穿黑色衣服的男生",
+    "shot_id": 1
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_2",
+    "name": "Shot 2",
+    "file": "keyframe_shot_02.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考圖片未通過審核或生成失敗：人物：穿黑色衣服的男生",
+    "shot_id": 2
+  },
+  {
+    "asset_type": "keyframe",
+    "asset_id": "shot_3",
+    "name": "Shot 3",
+    "file": "keyframe_shot_03.png",
+    "status": "blocked",
+    "review_status": "pending_review",
+    "reason": "必要參考圖片未通過審核或生成失敗：人物：穿黑色衣服的男生",
+    "shot_id": 3
+  }
+]

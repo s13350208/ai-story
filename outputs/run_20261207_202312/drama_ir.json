@@ -1,0 +1,140 @@
+{
+  "story_id": "short_story",
+  "characters": {
+    "char_1": {
+      "character_id": "char_1",
+      "name": "男生",
+      "gender": "男",
+      "appearance": "未指定",
+      "current_clothing": "紅色外套"
+    }
+  },
+  "props": {
+    "prop_1": {
+      "prop_id": "prop_1",
+      "name": "白色狗狗",
+      "description": "一隻白色的狗狗",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
+      "current_wearer": "未指定",
+      "current_location": "海邊",
+      "status": "散步中",
+      "is_fixed_in_scene": false
+    },
+    "prop_2": {
+      "prop_id": "prop_2",
+      "name": "紅色外套",
+      "description": "男生穿著的紅色外套",
+      "original_owner": "char_1",
+      "current_holder": "char_1",
+      "current_wearer": "char_1",
+      "current_location": "char_1身上",
+      "status": "穿着中",
+      "is_fixed_in_scene": false
+    }
+  },
+  "shots": [
+    {
+      "shot_id": 1,
+      "location": "海邊",
+      "scene_description": "一片開闊的海邊沙灘，海浪輕輕拍打岸邊，環境明亮自然。",
+      "environment_elements": [
+        "沙灘",
+        "海水"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿著紅色外套的男生帶著白色狗狗出現在海邊準備散步",
+      "visual_description": "穿著紅色外套的男生帶著白色狗狗，站在海邊的沙灘上，遠處是海景。",
+      "shot_type": "Wide Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "平靜"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "準備開始散步",
+        "prop_1": "準備開始散步"
+      },
+      "state_after": {
+        "char_1": "開始在海邊散步",
+        "prop_1": "開始在海邊散步"
+      }
+    },
+    {
+      "shot_id": 2,
+      "location": "海邊",
+      "scene_description": "海邊沙灘延伸的海岸線，背景是海浪與沙灘。",
+      "environment_elements": [
+        "沙灘",
+        "海岸線"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿著紅色外套的男生帶著白色狗狗在海邊向前散步",
+      "visual_description": "穿著紅色外套的男生與白色狗狗一同在沙灘上漫步，畫面呈現移動感。",
+      "shot_type": "Medium Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Pan",
+      "duration_seconds": 5.0,
+      "expressions": {
+        "char_1": "輕鬆"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "開始在海邊散步",
+        "prop_1": "開始在海邊散步"
+      },
+      "state_after": {
+        "char_1": "持續在海邊散步中",
+        "prop_1": "持續在海邊散步中"
+      }
+    },
+    {
+      "shot_id": 3,
+      "location": "海邊",
+      "scene_description": "海邊沙灘的另一隅，陽光灑在海岸上。",
+      "environment_elements": [
+        "沙灘",
+        "海浪"
+      ],
+      "character_ids": [
+        "char_1"
+      ],
+      "prop_ids": [
+        "prop_1",
+        "prop_2"
+      ],
+      "action": "穿著紅色外套的男生帶著白色狗狗繼續在海邊散步，畫面定格",
+      "visual_description": "穿著紅色外套的男生與白色狗狗並肩走在海邊，狗狗隨行在旁，畫面溫馨。",
+      "shot_type": "Full Shot",
+      "camera_angle": "Eye-level",
+      "camera_movement": "Static",
+      "duration_seconds": 4.0,
+      "expressions": {
+        "char_1": "愉悅"
+      },
+      "lighting": "Natural daylight",
+      "state_before": {
+        "char_1": "持續在海邊散步中",
+        "prop_1": "持續在海邊散步中"
+      },
+      "state_after": {
+        "char_1": "完成海邊散步",
+        "prop_1": "完成海邊散步"
+      }
+    }
+  ]
+}
